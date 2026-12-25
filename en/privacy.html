@@ -16,9 +16,9 @@
 <h2>Optional: AI</h2>
 <p>The app’s AI features are off until you choose a service in Settings and save your own key or address. You can choose Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google) or a server you enter yourself. Data is sent directly from the device to the service you chose, and not to the developer:</p>
 <ul>
-<li><b>Recognize with AI</b> sends an image of the drawing you have marked, when you tap the button.</li>
-<li><b>Chat with AI</b> sends what you write and the conversation so far. When you ask about the sheet, a description of what is on the sheet and what the app has calculated is sent too.</li>
-<li>The app may fetch the service’s list of models, so that it uses one that exists. No drawings or texts are sent with that.</li>
+<li><b>Recognize</b> sends an image of the drawing you have marked, when you tap the button. Text the device has read in the drawing is sent with it, and the positions and values of the components already on the sheet. If something is wrong and you choose <b>Read Again</b>, the drawing is sent again together with what you crossed out. <b>Without AI</b> reads the drawing on the device and sends nothing.</li>
+<li><b>Chat with AI</b> sends what you write and the conversation so far. When you ask about the sheet, a description of what is on the sheet and what the app has calculated is sent too. When you ask for a circuit, the names, descriptions and parameters of components in your library are also sent.</li>
+<li>The app may fetch the service’s list of models by itself, at most about once a day, and when you change the AI settings, so that it uses one that exists. A new model may be tried with a small test drawing that comes with the app, and the same happens when you tap <b>Test Connection</b>. Nothing of yours is sent with that.</li>
 </ul>
 <p>The service processes the data under your own agreement with it and its privacy policy: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a>. The key is stored in the Keychain on the device, and conversations are stored on the device; both can be deleted in the app. Without a chosen service, the app sends nothing to an AI.</p>
 <h2>Children</h2>

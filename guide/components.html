@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komponenter – JouleSketch</title>
+<meta name="description" content="Sådan placerer du komponenter, og sådan vender de rigtigt.">
+<link rel="alternate" hreflang="en" href="../en/guide/components.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/components.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details open><summary>Analoge kredsløb</summary><ul><li><a href="components.html" aria-current="page">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analoge kredsløb</p>
+<h1>Komponenter</h1>
+<p class="lead">Sådan placerer du komponenter, og sådan vender de rigtigt.</p>
+<h2 id="plac-r-en-komponent">Placér en komponent<a class="anchor" href="#plac-r-en-komponent" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Vælg den i paletten.</li><li>Klik på arket for at sætte den, eller <strong>træk</strong> den vej, den skal vende. Den begynder, hvor du trykkede.</li><li><kbd>R</kbd> roterer den, før du placerer den. På iPad og iPhone drejer <strong>Rotér</strong> den, du lige har sat, og de næste.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/place-ghost-dark.svg"><img src="billeder/place-ghost.svg" alt="En svag modstand med et trådkors." width="440" height="160" loading="lazy" decoding="async"></picture><figcaption>Før du klikker, står symbolet svagt på arket.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/place-drag-dark.svg"><img src="billeder/place-drag.svg" alt="En svag spændingskilde, der peger opad." width="440" height="220" loading="lazy" decoding="async"></picture><figcaption>En kilde trækkes fra − til +.</figcaption></figure></div>
+<p>Klikker du på en ledning, drejer komponenten sig på langs af ledningen og tager dens plads. Komponenter har altid samme længde; skal der være længere imellem dem, forbinder du dem med ledninger.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/place-on-wire-dark.svg"><img src="billeder/place-on-wire.svg" alt="En vandret ledning med en modstand midt på." width="440" height="160" loading="lazy" decoding="async"></picture><figcaption>En modstand sat på en ledning.</figcaption></figure>
+<h2 id="retningen">Retningen<a class="anchor" href="#retningen" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Komponent</th><th scope="col">Tast</th><th scope="col">Træk</th></tr></thead><tbody><tr><td>Spændingskilde</td><td><kbd>2</kbd></td><td>fra − til +</td></tr><tr><td>Signalgenerator</td><td><kbd>6</kbd></td><td>fra − til +</td></tr><tr><td>Strømkilde</td><td><kbd>3</kbd></td><td>i strømmens retning</td></tr><tr><td>Diode og lysdiode</td><td><kbd>4</kbd> <kbd>5</kbd></td><td>fra anode (+) til katode (−)</td></tr><tr><td>Zenerdiode</td><td><kbd>Z</kbd></td><td>placeres med et klik</td></tr><tr><td>Modstand, kondensator og spole</td><td><kbd>1</kbd> <kbd>C</kbd> <kbd>L</kbd></td><td>retningen er ligegyldig</td></tr><tr><td>Potentiometer</td><td><kbd>O</kbd></td><td>placeres med et klik</td></tr></tbody></table></div>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/directions-dark.svg"><img src="billeder/directions.svg" alt="To spændingskilder, en strømkilde, en diode og en lysdiode, der vender opad." width="760" height="160" loading="lazy" decoding="async"></picture><figcaption>Alle trukket nedefra og op.</figcaption></figure>
+<p>Komponenterne får selv navne som R1, R2 og S1. Navnet kan ændres i egenskaberne og bruges i gennemgangen og i Maple-koden.</p>
+<h2 id="potentiometer">Potentiometer<a class="anchor" href="#potentiometer" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Potentiometeret <kbd>O</kbd> ligger under <strong>Modstand</strong> i paletten. Forbind enderne A og B og glideren W, som er pilen.</p>
+<p>I egenskaberne skriver du hele modstanden og <strong>Gliderens stilling</strong> fra 0 til 1. Ved 0,25 er der en fjerdedel af modstanden mellem A og glideren og resten mellem glideren og B.</p>
+<p>Det tegnes som rektangel eller zigzag ligesom modstanden. Det vælger du i <a href="settings.html">indstillingerne</a>.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/potentiometer-dark.svg"><img src="billeder/potentiometer.svg" alt="En kilde, et potentiometer og et spændingspunkt ved glideren." width="500" height="320" loading="lazy" decoding="async"></picture><figcaption>Med 10 V over det hele og glideren på 0,25 er VA 7,5 V.</figcaption></figure>
+<h2 id="kontakter-og-trykknapper">Kontakter og trykknapper<a class="anchor" href="#kontakter-og-trykknapper" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Kontakt</strong> <kbd>X</kbd>: klik på den med Vælg for at åbne eller lukke den.</li><li><strong>Trykknap</strong> <kbd>B</kbd>: er lukket, så længe du holder den nede. Er den sat til normalt lukket (NC) i egenskaberne, er den i stedet åben imens.</li></ul>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/switch-open-dark.svg"><img src="billeder/switch-open.svg" alt="Kontakten er åben, og lysdioden er slukket." width="440" height="320" loading="lazy" decoding="async"></picture><figcaption>Åben kontakt: ingen strøm.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/switch-closed-dark.svg"><img src="billeder/switch-closed.svg" alt="Kontakten er lukket, og lysdioden lyser." width="440" height="320" loading="lazy" decoding="async"></picture><figcaption>Lukket kontakt: lysdioden lyser.</figcaption></figure></div>
+<p>Beregningen følger med med det samme.</p>
+<h3 id="kontakter-der-skifter-ved-t-0">Kontakter, der skifter ved t = 0<a class="anchor" href="#kontakter-der-skifter-ved-t-0" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Slå <strong>Skifter ved t = 0</strong> til i kontaktens egenskaber for at regne på en kondensator, der oplades, eller en spole, der får strøm. <a href="walkthrough.html">Gennemgang</a> får så metoden <strong>Forløb (RC/RL)</strong> med værdien før og efter lang tid, tidskonstanten, forløbet og en graf.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/switch-at-zero-dark.svg"><img src="billeder/switch-at-zero.svg" alt="Et RC-kredsløb med en kontakt." width="440" height="320" loading="lazy" decoding="async"></picture><figcaption>K1 lukker ved t = 0, og C1 bliver ladet op gennem R1.</figcaption></figure>
+<ul><li>Skriv en værdi under <strong>Find tiden til</strong> i kondensatorens eller spolens egenskaber for at få tidspunktet, hvor den nås.</li><li><strong>Læg forløbet på arket</strong> sætter grafen på arket.</li></ul>
+<h2 id="styrede-kilder">Styrede kilder<a class="anchor" href="#styrede-kilder" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>En styret kilde har en forstærkning og noget, der styrer den.</p>
+<ul><li>En <strong>spændingsstyret</strong> kilde måler spændingen Vs mellem et + og et − punkt. Træk de to små markører hen på de punkter, der skal måles imellem.</li><li>En <strong>strømstyret</strong> kilde måler strømmen Is gennem en ledning. Træk Is-markøren hen på ledningen.</li><li>Forstærkningen skrives i kildens egenskaber, fx 2, 3 mA/V eller 5 V/mA.</li></ul>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/controlled-dark.svg"><img src="billeder/controlled.svg" alt="En styret kilde med markørerne + og − på hver side af R1." width="600" height="320" loading="lazy" decoding="async"></picture><figcaption>S2 giver 3 gange spændingen over R1.</figcaption></figure>
+<aside class="note"><strong>Bemærk</strong><p>Op-amps og transistorer ligger i <a href="library.html">biblioteket</a>.</p></aside>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="editing.html"><span>Forrige</span>Markér, flyt og redigér</a><a class="next" rel="next" href="wires.html"><span>Næste</span>Ledninger</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#plac-r-en-komponent">Placér en komponent</a></li><li class="level2"><a href="#retningen">Retningen</a></li><li class="level2"><a href="#potentiometer">Potentiometer</a></li><li class="level2"><a href="#kontakter-og-trykknapper">Kontakter og trykknapper</a></li><li class="level3"><a href="#kontakter-der-skifter-ved-t-0">Kontakter, der skifter ved t = 0</a></li><li class="level2"><a href="#styrede-kilder">Styrede kilder</a></li></ul></nav>
+</div>
+</body>
+</html>

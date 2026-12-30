@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gennemgang og Maple – JouleSketch</title>
+<meta name="description" content="Se udregningen trin for trin med formler, som du kan følge eller bruge som facit.">
+<link rel="alternate" hreflang="en" href="../en/guide/walkthrough.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/walkthrough.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details open><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html" aria-current="page">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analoge kredsløb</p>
+<h1>Gennemgang og Maple</h1>
+<p class="lead">Se udregningen trin for trin med formler, som du kan følge eller bruge som facit.</p>
+<h2 id="aabn-gennemgangen">Åbn gennemgangen<a class="anchor" href="#aabn-gennemgangen" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Klik på <strong>Gennemgang</strong> i værktøjslinjen. Mangler der værdier, viser knappen hvilke.</li><li>Vælg metoden øverst.</li><li>Har arket <a href="groups.html">grupper</a>, kan du nøjes med en af dem.</li></ol>
+<div class="pictures"><figure class="screenshot"><a href="billeder/gennemgang.png"><img src="billeder/gennemgang.png" alt="Et kredsløb til venstre og ligningerne for det til højre." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Gennemgangen ved siden af arket.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/nodes-dark.svg"><img src="billeder/nodes.svg" alt="Kredsløbet med dit eget spændingspunkt VA og en åben ring med navnet VB." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Imens har arket de samme navne på knudepunkterne som ligningerne. Den åbne ring er et punkt, du ikke selv har sat.</figcaption></figure></div>
+<p>På iPad åbner den <strong>ved siden af arket</strong> og følger med, mens du retter. Knappen ved siden af krydset viser den i et vindue i stedet, og knappen i vinduet lægger den tilbage. På Mac vælger du også mellem et vindue og side om side.</p>
+<h2 id="metoderne">Metoderne<a class="anchor" href="#metoderne" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Metode</th><th scope="col">Hvad den gør</th><th scope="col">Kræver</th></tr></thead><tbody><tr><td><strong>Knudepunkt</strong></td><td>Kirchhoffs strømlov i hvert knudepunkt</td><td></td></tr><tr><td><strong>Maske</strong></td><td>Kirchhoffs spændingslov rundt i hver maske</td><td>Ingen ledninger, der krydser</td></tr><tr><td><strong>Superposition</strong></td><td>Hver kilde for sig, og bidragene lagt sammen</td><td></td></tr><tr><td><strong>Ohm og Kirchhoff</strong></td><td>Ét trin ad gangen, kun dem der fører til det, du spørger om</td><td></td></tr><tr><td><strong>Serie/parallel</strong></td><td>Den samlede modstand set fra kilden, og tilbage med spændingsdeler og strømdeler</td><td>Én kilde og modstande</td></tr><tr><td><strong>Thevenin/Norton</strong></td><td>Voc, Rt, Isc, ækvivalenterne og den største effekt</td><td>En Req på tegningen</td></tr><tr><td><strong>Samlet modstand</strong></td><td>Modstandene lagt sammen trin for trin</td><td>En Req på tegningen</td></tr><tr><td><strong>Forløb (RC/RL)</strong></td><td>Opladning og afladning over tid</td><td>En kontakt, der skifter ved t = 0</td></tr><tr><td><strong>Operationsforstærker</strong></td><td>V+ = V−, strømmene og Vo trin for trin</td><td>En ideel op-amp med modkobling</td></tr><tr><td><strong>Arbejdslinje</strong></td><td>Resten af kredsløbet som Vt og Rt, linjens to punkter og arbejdspunktet</td><td>Én diode, lysdiode eller transistor</td></tr><tr><td><strong>Effekt</strong></td><td>P = V · I for hver komponent, og om den afgiver eller modtager</td><td></td></tr></tbody></table></div>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-mesh-dark.svg"><img src="billeder/measure-mesh.svg" alt="To runde pile, en i hver maske." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Maskemetoden bruger de maskestrømme, du har sat.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/equivalent-dark.svg"><img src="billeder/equivalent.svg" alt="En Req mellem to punkter." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Thevenin/Norton og Samlet modstand bruger en Req.</figcaption></figure></div>
+<p>Passer en metode ikke til kredsløbet, står der hvorfor.</p>
+<ul><li><strong>Samlet modstand</strong> sender en teststrøm på 1 A gennem nettet, når det ikke kan deles op i serie og parallel, fx en bro.</li><li><strong>Operationsforstærker</strong> finder også udgangens hældning, når der kun er en kondensator fra udgangen til − (en integrator).</li><li><strong>Arbejdslinje</strong> viser udsving og forstærkning, når der er en signalgenerator.</li></ul>
+<aside class="note"><strong>Bemærk</strong><p>Mangler en komponent sin værdi, men giver de kendte spændinger og strømme den, finder gennemgangen den først og regner derefter kredsløbet som normalt.</p></aside>
+<h2 id="kopi-r-til-maple">Kopiér til Maple<a class="anchor" href="#kopi-r-til-maple" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>På Mac står <strong>Maple-koden</strong> under gennemgangen: kendte værdier med enheder, navngivne ligninger og de resultater, du har bedt om.</p>
+<figure class="screenshot"><a href="billeder/maple.png"><img src="billeder/maple.png" alt="Gennemgangen på en Mac, rullet ned til Maple-koden." width="800" height="500" loading="lazy" decoding="async"></a><figcaption>Maple-koden under gennemgangen.</figcaption></figure>
+<ul><li><strong>Kopiér til Maple</strong> sætter beregningen ind i en worksheet som 2-D Math med sænkede navne og brøker.</li><li><strong>Kopiér som tekst</strong> giver almindelig Maple-kode.</li><li>Knappen ved hver ligning kopierer kun den. På iPad og iPhone holder du fingeren på ligningen.</li></ul>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="curves.html"><span>Forrige</span>Dioder, transistorer og kurver</a><a class="next" rel="next" href="study-mode.html"><span>Næste</span>Study mode</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#aabn-gennemgangen">Åbn gennemgangen</a></li><li class="level2"><a href="#metoderne">Metoderne</a></li><li class="level2"><a href="#kopi-r-til-maple">Kopiér til Maple</a></li></ul></nav>
+</div>
+</body>
+</html>

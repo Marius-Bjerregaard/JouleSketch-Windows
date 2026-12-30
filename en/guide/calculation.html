@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The calculation – JouleSketch</title>
+<meta name="description" content="The circuit is calculated all the time while you draw. Calculated values are shown in gray italics in the drawing.">
+<link rel="alternate" hreflang="da" href="../../guide/calculation.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/calculation.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details open><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html" aria-current="page">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analog Circuits</p>
+<h1>The calculation</h1>
+<p class="lead">The circuit is calculated all the time while you draw. Calculated values are shown in gray italics in the drawing.</p>
+<h2 id="see-what-s-missing">See what’s missing<a class="anchor" href="#see-what-s-missing" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Click <strong>Calculation</strong> in the toolbar. It’s only a symbol: ✓ when everything is calculated, ? with a number when values are missing, and ⚠︎ when something is wrong.</li><li>Read the list: what’s been found, what’s missing, and whether any of the known values contradict each other.</li><li>Choose a line to have it marked on the sheet.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/missing-dark.svg"><img src="../../guide/billeder/missing.svg" alt="The voltage divider with a question mark at R2." width="400" height="300" loading="lazy" decoding="async"></picture><figcaption>R2 isn’t entered, so VA can’t be calculated.</figcaption></figure><figure class="screenshot"><a href="billeder/beregning.png"><img src="billeder/beregning.png" alt="The list under Calculation with R2, which can’t be calculated yet." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Calculation tells you what is missing.</figcaption></figure></div>
+<p>When everything is calculated, <strong>Show the Calculation Step by Step</strong> opens the <a href="walkthrough.html">walkthrough</a>.</p>
+<h2 id="calculate-backwards">Calculate backwards<a class="anchor" href="#calculate-backwards" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>You don’t have to know the components. Enter for example a voltage in a voltage node or a current in a current arrow, and leave a resistor’s field empty. If there are enough values, the app finds the resistor.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/unknown-dark.svg"><img src="billeder/unknown.svg" alt="I1 is 2 mA, and R1 shows 3.5 kΩ in gray italics." width="440" height="320" loading="lazy" decoding="async"></picture><figcaption>The current is known, and R1 is found from it.</figcaption></figure>
+<aside class="note"><strong>Note</strong><p>If you enter more values than the circuit allows, Calculation says that they contradict each other. Delete one of them, so the app finds it itself.</p></aside>
+<h2 id="dc-or-ac">DC or AC<a class="anchor" href="#dc-or-ac" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Without a signal generator</strong> the calculation is DC: a capacitor is an open circuit, and an inductor is a short circuit.</li><li><strong>With a signal generator</strong> it’s AC with phasors. See <a href="signals.html">Signals and oscilloscope</a>.</li></ul>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/direct-dark.svg"><img src="../../guide/billeder/direct.svg" alt="An RC circuit with a voltage source." width="480" height="320" loading="lazy" decoding="async"></picture><figcaption>DC: no current flows through the capacitor, so VA is 5 V.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/alternating-dark.svg"><img src="billeder/alternating.svg" alt="An RC circuit with a signal generator." width="480" height="320" loading="lazy" decoding="async"></picture><figcaption>AC: VA is shown as amplitude and phase.</figcaption></figure></div>
+<p>That only goes for the part of the circuit the generator is connected to. Separate parts are calculated on their own.</p>
+<h2 id="keep-something-out-of-the-calculation">Keep something out of the calculation<a class="anchor" href="#keep-something-out-of-the-calculation" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>Put it in a <a href="groups.html">group</a>, and turn on <strong>Drawing Only</strong>.</li><li>On a Mac you can also draw an <strong>excluded area</strong>: hold <kbd>⌘</kbd>, and drag with the right mouse button.</li></ul>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/group-drawing-only-dark.svg"><img src="billeder/group-drawing-only.svg" alt="Two groups. The right one is dashed." width="512" height="256" loading="lazy" decoding="async"></picture><figcaption>“Drawing only” has a dashed border.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/excluded-dark.svg"><img src="billeder/excluded.svg" alt="The circuit on the right is under a gray, dashed area." width="512" height="256" loading="lazy" decoding="async"></picture><figcaption>An excluded area.</figcaption></figure></div>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="measuring.html"><span>Previous</span>Measure and calculate</a><a class="next" rel="next" href="signals.html"><span>Next</span>Signals and oscilloscope</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#see-what-s-missing">See what’s missing</a></li><li class="level2"><a href="#calculate-backwards">Calculate backwards</a></li><li class="level2"><a href="#dc-or-ac">DC or AC</a></li><li class="level2"><a href="#keep-something-out-of-the-calculation">Keep something out of the calculation</a></li></ul></nav>
+</div>
+</body>
+</html>

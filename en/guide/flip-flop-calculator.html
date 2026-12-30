@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The flip-flop calculator – JouleSketch</title>
+<meta name="description" content="Design a counter or a state machine: enter what it should do, and get the flip-flops’ inputs.">
+<link rel="alternate" hreflang="da" href="../../guide/flip-flop-calculator.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/flip-flop-calculator.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details open><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html" aria-current="page">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Digital Circuits</p>
+<h1>The flip-flop calculator</h1>
+<p class="lead">Design a counter or a state machine: enter what it should do, and get the flip-flops’ inputs.</p>
+<h2 id="make-a-counter">Make a counter<a class="anchor" href="#make-a-counter" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Open <strong>Analysis › Calculator › Flip-Flops</strong>.</li><li>Choose the flip-flop type (D, T, JK, or SR) and the number (1–4).</li><li>Enter the <strong>counting sequence</strong>, for example <code>0, 1, 3, 2</code>, and click <strong>Use</strong>. The last state goes back to the first.</li><li>Read the expressions under <strong>Flip-flop inputs</strong>, in SOP or POS.</li><li><strong>Draw the circuit on the sheet</strong> draws the flip-flops, the gates, one shared clock, and a flag on every Q.</li></ol>
+<div class="pictures"><figure class="screenshot"><a href="billeder/flipflop-lommeregner.png"><img src="billeder/flipflop-lommeregner.png" alt="The calculator with the state table and the inputs." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>The sequence 0, 1, 3, 2 with D flip-flops.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/counter-gray-dark.svg"><img src="../../guide/billeder/counter-gray.svg" alt="Two D flip-flops where the Q of one goes to the D of the other." width="644" height="484" loading="lazy" decoding="async"></picture><figcaption>The circuit it draws.</figcaption></figure></div>
+<p>States that aren’t in the sequence become X. If the sequence goes higher than the flip-flops can count, more are added by themselves.</p>
+<h2 id="make-a-state-machine">Make a state machine<a class="anchor" href="#make-a-state-machine" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>External inputs</strong> (0–2), for example up/down: the table gets a row for every state and every value of the inputs.</li><li><strong>Outputs</strong> (0–3): click in their values for each row.</li><li><strong>Name states</strong> gives a column for the names (A, B …).</li><li><strong>Next</strong> can be clicked in for each state instead of writing a sequence.</li><li><strong>Fill from Custom State Diagram</strong> takes it all from the diagram you’ve drawn yourself in <a href="study-tables.html">study mode</a>.</li></ul>
+<figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/tabel-diagram-dark.png"><img src="../../guide/billeder/tabel-diagram.png" alt="Four circles with arrows from one to the next." width="352" height="352" loading="lazy" decoding="async"></picture><figcaption>A state diagram for a counter with four states.</figcaption></figure>
+<h2 id="the-excitation-table">The excitation table<a class="anchor" href="#the-excitation-table" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>What the inputs have to be for Q to go from one value to the other. Q⁺ is the next one.</p>
+<div class="table"><table><thead><tr><th scope="col">Q → Q⁺</th><th scope="col">D</th><th scope="col">T</th><th scope="col">J K</th><th scope="col">S R</th></tr></thead><tbody><tr><td>0 → 0</td><td>0</td><td>0</td><td>0 X</td><td>0 X</td></tr><tr><td>0 → 1</td><td>1</td><td>1</td><td>1 X</td><td>1 0</td></tr><tr><td>1 → 0</td><td>0</td><td>1</td><td>X 1</td><td>0 1</td></tr><tr><td>1 → 1</td><td>1</td><td>0</td><td>X 0</td><td>X 0</td></tr></tbody></table></div>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="calculator.html"><span>Previous</span>The calculator</a><a class="next" rel="next" href="study-tables.html"><span>Next</span>Your own tables and diagrams</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#make-a-counter">Make a counter</a></li><li class="level2"><a href="#make-a-state-machine">Make a state machine</a></li><li class="level2"><a href="#the-excitation-table">The excitation table</a></li></ul></nav>
+</div>
+</body>
+</html>

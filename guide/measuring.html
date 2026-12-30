@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mål og beregn – JouleSketch</title>
+<meta name="description" content="Målingerne viser, hvad der sker i kredsløbet. Hver af dem kan også have en kendt værdi, som programmet regner videre ud fra.">
+<link rel="alternate" hreflang="en" href="../en/guide/measuring.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/measuring.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details open><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html" aria-current="page">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analoge kredsløb</p>
+<h1>Mål og beregn</h1>
+<p class="lead">Målingerne viser, hvad der sker i kredsløbet. Hver af dem kan også have en kendt værdi, som programmet regner videre ud fra.</p>
+<h2 id="spaendingspunkt">Spændingspunkt<a class="anchor" href="#spaendingspunkt" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Vælg <strong>Spændingspunkt</strong> <kbd>P</kbd>, og klik på en ledning. Punktet får et navn (VA, VB …) og viser spændingen i forhold til stel.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-point-dark.svg"><img src="billeder/measure-point.svg" alt="Et spændingspunkt på ledningen over R2." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>VA er 12 V i forhold til stel.</figcaption></figure>
+<h2 id="spaendingsfald">Spændingsfald<a class="anchor" href="#spaendingsfald" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Et spændingsfald viser spændingen mellem to vilkårlige punkter.</p>
+<ul><li><strong>Mac:</strong> <kbd>⌘</kbd>-klik på spændingspunkt-værktøjet, eller hold <kbd>⌘</kbd>, og træk fra + til −.</li><li><strong>iPad og iPhone:</strong> vælg Spændingspunkt, slå <strong>Spændingsfald</strong> til øverst på arket, og træk fra + til −.</li></ul>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-drop-dark.svg"><img src="billeder/measure-drop.svg" alt="Et + over R2 og et − under den med spændingen imellem." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Spændingen over R2.</figcaption></figure>
+<h2 id="stroem-i-ledning">Strøm i ledning<a class="anchor" href="#stroem-i-ledning" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Vælg <strong>Strøm i ledning</strong> <kbd>I</kbd>, og klik på en ledning for at sætte en strømpil. Træk langs ledningen for at vælge retningen, eller tryk <kbd>R</kbd> for at vende den.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-current-dark.svg"><img src="billeder/measure-current.svg" alt="En pil på ledningen til R3 viser I1 = 8 mA." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Strømmen gennem R3.</figcaption></figure>
+<h2 id="maskestroem">Maskestrøm<a class="anchor" href="#maskestroem" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Vælg <strong>Maskestrøm</strong> <kbd>M</kbd>, og klik inde i en maske. Pilen viser strømmen med eller mod uret, og <kbd>R</kbd> vender den. Navn og retning bruges af maskemetoden.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-mesh-dark.svg"><img src="billeder/measure-mesh.svg" alt="To runde pile, en i hver maske." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>IA går med uret og IB mod uret.</figcaption></figure>
+<h2 id="effekt">Effekt<a class="anchor" href="#effekt" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Vælg <strong>Effekt</strong> <kbd>F</kbd>. Klik på en komponent for at slå dens effektcirkel til og fra, eller træk en cirkel om flere for at se den samlede effekt. For en kilde står der, om den <strong>afgiver</strong> eller <strong>optager</strong> effekten.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-power-dark.svg"><img src="billeder/measure-power.svg" alt="Cirkler om S1 og R3 med effekten ved hver." width="720" height="320" loading="lazy" decoding="async"></picture><figcaption>Kilden afgiver effekten, og R3 optager den.</figcaption></figure>
+<h2 id="samlet-modstand">Samlet modstand<a class="anchor" href="#samlet-modstand" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Vælg <strong>Samlet modstand, Req</strong> <kbd>E</kbd>.</li><li>Klik på det første punkt (A) og så det andet (B).</li></ol>
+<p>Req er modstanden set mellem de to punkter, med spændingskilder kortsluttet og strømkilder afbrudt.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/equivalent-dark.svg"><img src="billeder/equivalent.svg" alt="En Req mellem to punkter viser 2 kΩ." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>6 kΩ parallelt med 3 kΩ er 2 kΩ, når kilden er kortsluttet.</figcaption></figure>
+<h3 id="thevenin-og-norton">Thevenin og Norton<a class="anchor" href="#thevenin-og-norton" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Slå <strong>Thevenin-ækvivalent</strong> til i Req'ens egenskaber. Så vises også Vt, Rt og Isc og den største effekt i en belastning (RL = Rt). Skriv en <strong>mindste effekt</strong> for at få de RL, der giver mindst den.</p>
+<h3 id="kildetransformation">Kildetransformation<a class="anchor" href="#kildetransformation" aria-hidden="true" tabindex="-1">#</a></h3>
+<p><strong>Kildetransformation</strong> i en kildes egenskaber bytter en spændingskilde i serie med en modstand om til en strømkilde med modstanden parallelt, og omvendt.</p>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/source-before-dark.svg"><img src="billeder/source-before.svg" alt="En spændingskilde i serie med R1." width="480" height="320" loading="lazy" decoding="async"></picture><figcaption>Før: 12 V i serie med 3 kΩ.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/source-after-dark.svg"><img src="billeder/source-after.svg" alt="En strømkilde parallelt med en modstand." width="600" height="320" loading="lazy" decoding="async"></picture><figcaption>Efter: 4 mA parallelt med 3 kΩ. VA er den samme.</figcaption></figure></div>
+<h2 id="hvad-der-vises-med-en-signalgenerator">Hvad der vises med en signalgenerator<a class="anchor" href="#hvad-der-vises-med-en-signalgenerator" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Når værdien svinger, vælger du i målingens egenskaber under <strong>Vis</strong>, hvad der står:</p>
+<div class="table"><table><thead><tr><th scope="col">Valg</th><th scope="col">Hvad det er</th></tr></thead><tbody><tr><td><strong>Automatisk</strong></td><td>Amplitude ∠ fase, eller middelværdi og grundtone</td></tr><tr><td><strong>Øjebliksværdi</strong></td><td>Svinger med signalet, når det er langsomt; hurtigere signaler vises som RMS</td></tr><tr><td><strong>Middelværdi</strong></td><td>Som et multimeter på DC</td></tr><tr><td><strong>RMS</strong></td><td>Som et multimeter på AC</td></tr><tr><td><strong>Spidsværdi</strong></td><td>Den største værdi</td></tr></tbody></table></div>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="ground.html"><span>Forrige</span>Stel (0 V)</a><a class="next" rel="next" href="calculation.html"><span>Næste</span>Beregningen</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#spaendingspunkt">Spændingspunkt</a></li><li class="level2"><a href="#spaendingsfald">Spændingsfald</a></li><li class="level2"><a href="#stroem-i-ledning">Strøm i ledning</a></li><li class="level2"><a href="#maskestroem">Maskestrøm</a></li><li class="level2"><a href="#effekt">Effekt</a></li><li class="level2"><a href="#samlet-modstand">Samlet modstand</a></li><li class="level3"><a href="#thevenin-og-norton">Thevenin og Norton</a></li><li class="level3"><a href="#kildetransformation">Kildetransformation</a></li><li class="level2"><a href="#hvad-der-vises-med-en-signalgenerator">Hvad der vises med en signalgenerator</a></li></ul></nav>
+</div>
+</body>
+</html>

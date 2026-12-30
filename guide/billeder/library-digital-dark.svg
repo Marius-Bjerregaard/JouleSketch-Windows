@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 272" width="672" height="272" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#282624" d="M0 0H672V272H0z"/>
+<path fill="#000000" fill-opacity="0.43" fill-rule="evenodd" d="M0 0H672V272H0zM-136 -144H1464V1456H-136z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-136 -144H1464V1456H-136z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.36" stroke-width="1.5" stroke-dasharray="1.5 14.5" d="M55.25 0H168.75M199.25 0H328.75M359.25 0H488.75M519.25 0H648.75M55.25 32H168.75M199.25 32H328.75M359.25 32H488.75M519.25 32H648.75M55.25 48H168.75M199.25 48H328.75M359.25 48H488.75M519.25 48H648.75M55.25 64H168.75M199.25 64H328.75M359.25 64H488.75M519.25 64H648.75M55.25 80H168.75M199.25 80H328.75M359.25 80H488.75M519.25 80H648.75M55.25 96H168.75M199.25 96H328.75M359.25 96H488.75M519.25 96H648.75M55.25 112H168.75M199.25 112H328.75M359.25 112H488.75M519.25 112H648.75M55.25 128H168.75M199.25 128H328.75M359.25 128H488.75M519.25 128H648.75M55.25 144H168.75M199.25 144H328.75M359.25 144H488.75M519.25 144H648.75M55.25 160H168.75M199.25 160H328.75M359.25 160H488.75M519.25 160H648.75M55.25 192H168.75M199.25 192H328.75M359.25 192H488.75M519.25 192H648.75M55.25 208H168.75M199.25 208H328.75M359.25 208H488.75M519.25 208H648.75M55.25 224H168.75M199.25 224H328.75M359.25 224H488.75M519.25 224H648.75M55.25 240H168.75M199.25 240H328.75M359.25 240H488.75M519.25 240H648.75M55.25 256H168.75M199.25 256H328.75M359.25 256H488.75M519.25 256H648.75M55.25 272H168.75M199.25 272H328.75M359.25 272H488.75M519.25 272H648.75"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.36" stroke-width="1.5" stroke-dasharray="1.5 30.5" d="M7.25 0H40.75M7.25 32H40.75M7.25 48H40.75M7.25 64H40.75M7.25 80H40.75M7.25 96H40.75M7.25 112H40.75M7.25 128H40.75M7.25 144H40.75M7.25 160H40.75M7.25 192H40.75M7.25 208H40.75M7.25 224H40.75M7.25 240H40.75M7.25 256H40.75M7.25 272H40.75"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 13.5" d="M6.75 16H665.25M6.75 176H665.25"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 157.5" d="M22.75 0H665.25M22.75 32H665.25M22.75 48H665.25M22.75 64H665.25M22.75 80H665.25M22.75 96H665.25M22.75 112H665.25M22.75 128H665.25M22.75 144H665.25M22.75 160H665.25M22.75 192H665.25M22.75 208H665.25M22.75 224H665.25M22.75 240H665.25M22.75 256H665.25M22.75 272H665.25"/>
+<path fill="#e58f88" fill-opacity="0.04" d="M72 32L152 32L152 80L72 80z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M72 32L152 32L152 80L72 80z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M56 48L72 48M56 64L72 64M152 48L168 48M152 64L168 64"/>
+<text xml:space="preserve" x="76" y="51.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">A</tspan></text>
+<text xml:space="preserve" x="76" y="67.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">B</tspan></text>
+<text xml:space="preserve" x="148" y="51.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">S</tspan></text>
+<text xml:space="preserve" x="148" y="67.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">C</tspan></text>
+<text xml:space="preserve" x="72" y="92.89"><tspan fill="#ece8e1" font-size="11.04" font-weight="600">U1</tspan></text>
+<path fill="#e58f88" fill-opacity="0.04" d="M296 32L376 32L376 160L296 160z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M296 32L376 32L376 160L296 160z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M280 48L296 48M280 64L296 64M280 80L296 80M280 96L296 96M280 128L296 128M280 144L296 144M376 48L392 48"/>
+<text xml:space="preserve" x="300" y="51.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">D0</tspan></text>
+<text xml:space="preserve" x="300" y="67.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">D1</tspan></text>
+<text xml:space="preserve" x="300" y="83.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">D2</tspan></text>
+<text xml:space="preserve" x="300" y="99.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">D3</tspan></text>
+<text xml:space="preserve" x="300" y="131.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">S1</tspan></text>
+<text xml:space="preserve" x="300" y="147.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">S0</tspan></text>
+<text xml:space="preserve" x="372" y="51.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">Y</tspan></text>
+<text xml:space="preserve" x="296" y="172.89"><tspan fill="#ece8e1" font-size="11.04" font-weight="600">U2</tspan></text>
+<path fill="#e58f88" fill-opacity="0.04" d="M520 32L600 32L600 224L520 224z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M520 32L600 32L600 224L520 224z"/>
+<path fill="none" stroke="#e58f88" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M504 48L520 48M504 64L520 64M504 96L520 96M504 112L520 112M504 144L520 144M504 160L520 160M504 192L520 192M504 208L520 208M600 48L616 48M600 96L616 96M600 144L616 144M600 192L616 192"/>
+<text xml:space="preserve" x="524" y="51.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">1A</tspan></text>
+<text xml:space="preserve" x="524" y="67.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">1B</tspan></text>
+<text xml:space="preserve" x="524" y="99.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">2A</tspan></text>
+<text xml:space="preserve" x="524" y="115.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">2B</tspan></text>
+<text xml:space="preserve" x="524" y="147.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">3A</tspan></text>
+<text xml:space="preserve" x="524" y="163.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">3B</tspan></text>
+<text xml:space="preserve" x="524" y="195.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">4A</tspan></text>
+<text xml:space="preserve" x="524" y="211.41"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">4B</tspan></text>
+<text xml:space="preserve" x="596" y="51.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">1Y</tspan></text>
+<text xml:space="preserve" x="596" y="99.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">2Y</tspan></text>
+<text xml:space="preserve" x="596" y="147.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">3Y</tspan></text>
+<text xml:space="preserve" x="596" y="195.41" text-anchor="end"><tspan fill="#ece8e1" font-size="9.6" font-weight="600">4Y</tspan></text>
+<text xml:space="preserve" x="510.4" y="45.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">1</tspan></text>
+<text xml:space="preserve" x="510.4" y="61.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">2</tspan></text>
+<text xml:space="preserve" x="510.4" y="93.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">4</tspan></text>
+<text xml:space="preserve" x="510.4" y="109.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">5</tspan></text>
+<text xml:space="preserve" x="510.4" y="141.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">9</tspan></text>
+<text xml:space="preserve" x="510.4" y="157.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">10</tspan></text>
+<text xml:space="preserve" x="510.4" y="189.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">12</tspan></text>
+<text xml:space="preserve" x="510.4" y="205.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">13</tspan></text>
+<text xml:space="preserve" x="609.6" y="45.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">3</tspan></text>
+<text xml:space="preserve" x="609.6" y="93.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">6</tspan></text>
+<text xml:space="preserve" x="609.6" y="141.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">8</tspan></text>
+<text xml:space="preserve" x="609.6" y="189.27" text-anchor="middle"><tspan fill="#ece8e1" fill-opacity="0.75" font-size="6.72" font-weight="400">11</tspan></text>
+<text xml:space="preserve" x="520" y="236.89"><tspan fill="#ece8e1" font-size="11.04" font-weight="600">U3</tspan></text>
+</svg>

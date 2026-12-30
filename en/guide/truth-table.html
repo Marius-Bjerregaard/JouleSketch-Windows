@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truth table and Karnaugh map – JouleSketch</title>
+<meta name="description" content="Analysis reads what you’ve drawn and finds the shortest expression for it.">
+<link rel="alternate" hreflang="da" href="../../guide/truth-table.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/truth-table.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details open><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html" aria-current="page">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Digital Circuits</p>
+<h1>Truth table and Karnaugh map</h1>
+<p class="lead">Analysis reads what you’ve drawn and finds the shortest expression for it.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/gates-dark.svg"><img src="../../guide/billeder/gates.svg" alt="Gates with three inputs and one output." width="700" height="314" loading="lazy" decoding="async"></picture><figcaption>The circuit the rest of this page uses: Y = A·B + C´.</figcaption></figure>
+<h2 id="open-the-analysis">Open the analysis<a class="anchor" href="#open-the-analysis" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Click <strong>Analysis</strong> in the toolbar.</li><li>Choose <strong>Report › Circuit</strong> at the top of the panel.</li><li>Go through the three steps: <strong>Table</strong>, <strong>Karnaugh</strong>, and <strong>Expression</strong>.</li></ol>
+<figure class="screenshot"><a href="billeder/analyse-tabel.png"><img src="billeder/analyse-tabel.png" alt="The sheet on the left and the truth table in the panel on the right." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Analysis at the step Table.</figcaption></figure>
+<p>Drag the panel’s edge to make it wider. The button next to ✕ lets it fill the whole window.</p>
+<h2 id="from-table-to-expression">From table to expression<a class="anchor" href="#from-table-to-expression" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="pictures"><figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/tabel-sandhed-dark.png"><img src="../../guide/billeder/tabel-sandhed.png" alt="A truth table with A, B, C, and Y." width="262" height="257" loading="lazy" decoding="async"></picture><figcaption>The table for the circuit.</figcaption></figure><figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/tabel-karnaugh-dark.png"><img src="../../guide/billeder/tabel-karnaugh.png" alt="A Karnaugh map with two colored groups." width="248" height="154" loading="lazy" decoding="async"></picture><figcaption>Y = A·B + C´. The group with C´ wraps around the edge.</figcaption></figure></div>
+<ul><li><strong>The expression from the drawing</strong> is what the gates calculate, read gate by gate.</li><li><strong>The simplest expression</strong> is found with a Karnaugh map for 2–4 inputs and with Quine–McCluskey for more.</li><li><strong>SOP</strong> is a sum of products, made from the ones. <strong>POS</strong> is a product of sums, made from the zeros.</li><li><strong>How the Expression Is Found</strong> opens all the steps: which variables change and disappear in each group, and which are shared.</li></ul>
+<p>If the circuit has several outputs, you choose which one is shown.</p>
+<div class="pictures"><figure class="screenshot"><a href="billeder/analyse-karnaugh.png"><img src="billeder/analyse-karnaugh.png" alt="The map in the panel beside the sheet." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>The step Karnaugh.</figcaption></figure><figure class="screenshot"><a href="billeder/analyse-udtryk.png"><img src="billeder/analyse-udtryk.png" alt="The expression and a list of how it was found." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>The step Expression with the steps opened.</figcaption></figure></div>
+<h2 id="work-with-the-table">Work with the table<a class="anchor" href="#work-with-the-table" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Move columns:</strong> drag a column heading. The first input is the most significant bit, so the rows, the map, and the expression follow.</li><li><strong>m-range:</strong> enter for example <code>[0,9]</code> to see only those rows. With <code>[-8,7]</code>, the inputs are read as a signed number (2’s complement).</li><li><strong>Show as Numbers or 2’s complement:</strong> if the signals are named like the bits of a number (A3 … A0), the table can show the numbers. Enter a formula, for example R = A + B, and every row is checked, and wrong rows and overflow are marked.</li><li><strong>Use in Calculator</strong> copies the table to <a href="calculator.html">the calculator</a>.</li><li><strong>Compare with the calculator’s truth table</strong> marks the rows where the drawing gives something else.</li></ul>
+<h2 id="several-problems-on-one-sheet">Several problems on one sheet<a class="anchor" href="#several-problems-on-one-sheet" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Put a <a href="groups.html">group</a> around each problem, and choose the group at the top of the analysis. Then only what’s entirely inside the box is shown.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/digital-groups-dark.svg"><img src="billeder/digital-groups.svg" alt="Two gates, each in its own colored box." width="736" height="176" loading="lazy" decoding="async"></picture><figcaption>Two tasks on one sheet, each in its own group.</figcaption></figure>
+<h3 id="put-the-table-on-the-sheet">Put the table on the sheet<a class="anchor" href="#put-the-table-on-the-sheet" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Double-click an empty place inside the group.</li><li>Choose under <strong>Insert from Report</strong>, for example the truth table or the Karnaugh maps.</li></ol>
+<p>They’re placed next to the group and follow the circuit, also while the clock runs. Drag them to move them, and double-click to choose what they show.</p>
+<aside class="note"><strong>Note</strong><p>A circuit with feedback has no truth table, because its outputs also depend on what happened before. It’s still simulated on the sheet.</p></aside>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="digital.html"><span>Previous</span>Gates, inputs, and outputs</a><a class="next" rel="next" href="flip-flops.html"><span>Next</span>Flip-flops, clock, and flags</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#open-the-analysis">Open the analysis</a></li><li class="level2"><a href="#from-table-to-expression">From table to expression</a></li><li class="level2"><a href="#work-with-the-table">Work with the table</a></li><li class="level2"><a href="#several-problems-on-one-sheet">Several problems on one sheet</a></li><li class="level3"><a href="#put-the-table-on-the-sheet">Put the table on the sheet</a></li></ul></nav>
+</div>
+</body>
+</html>

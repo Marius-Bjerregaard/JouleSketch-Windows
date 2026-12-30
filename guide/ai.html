@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brug din egen AI – JouleSketch</title>
+<meta name="description" content="AI er valgfrit. Med din egen nøgle kan en AI læse dine tegninger, tegne kredsløb og svare på spørgsmål om arket.">
+<link rel="alternate" hreflang="en" href="../en/guide/ai.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/ai.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details open><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html" aria-current="page">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Tegn og genkend</p>
+<h1>Brug din egen AI</h1>
+<p class="lead">AI er valgfrit. Med din egen nøgle kan en AI læse dine tegninger, tegne kredsløb og svare på spørgsmål om arket.</p>
+<h2 id="tilfoej-en-ai">Tilføj en AI<a class="anchor" href="#tilfoej-en-ai" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Åbn <strong>Indstillinger</strong>, og vælg en tjeneste.</li><li>Lav en nøgle hos tjenesten. <a href="#saadan-faar-du-en-noegle">Sådan får du en nøgle</a> viser vejen trin for trin.</li><li>Indsæt nøglen. Den bliver prøvet med det samme.</li></ol>
+<p>Du kan også bruge din egen server med OpenAI’s API, fx Ollama eller LM Studio på din computer.</p>
+<p><strong>Rundvisning i AI</strong> i menuen ⋯ viser derefter Genkend og Chat med AI på et øveark.</p>
+<h2 id="saadan-faar-du-en-noegle">Sådan får du en nøgle<a class="anchor" href="#saadan-faar-du-en-noegle" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Nøglen laver du hos tjenesten, og du betaler tjenesten for det, du bruger. De samme trin står i appen under <strong>Sådan får du en nøgle</strong>, og dér bliver nøglen prøvet, når du indsætter den. Tjenesternes sider kan se lidt anderledes ud senere.</p>
+<h3 id="claude-anthropic">Claude (Anthropic)<a class="anchor" href="#claude-anthropic" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Log ind på <a href="https://platform.claude.com/keys/api-keys">Claude Console</a>, eller opret en konto. Den hører til API'en og er ikke det samme som et abonnement på claude.ai.</li><li>Køb kredit under <strong>Billing</strong> med <strong>Buy credits</strong>. Uden kredit svarer AI'en ikke.</li><li>Åbn <strong>API keys</strong>, og klik på <strong>Create key</strong>. Bliver du spurgt om andre måder at forbinde på, så vælg <strong>Somewhere else</strong>. Giv nøglen et navn, fx JouleSketch.</li><li>Kopiér nøglen med det samme. Den begynder med <strong>sk-ant-</strong> og bliver kun vist den ene gang.</li></ol>
+<h3 id="chatgpt-openai">ChatGPT (OpenAI)<a class="anchor" href="#chatgpt-openai" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Log ind på <a href="https://platform.openai.com/api-keys">OpenAI Platform</a>, eller opret en konto. Du skal bekræfte et mobilnummer. Betalingen er adskilt fra ChatGPT.</li><li>Tilføj et betalingskort under <strong>Billing</strong>, og køb kredit for mindst 5 $. <strong>Auto-reload</strong> er slået til fra begyndelsen; slå det fra, hvis der ikke må købes mere af sig selv.</li><li>Åbn <strong>API keys</strong>, og lav en ny nøgle. Giv den et navn, fx JouleSketch.</li><li>Kopiér nøglen med det samme, og gem den et sikkert sted. Den begynder med <strong>sk-</strong>.</li></ol>
+<h3 id="gemini-google">Gemini (Google)<a class="anchor" href="#gemini-google" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Log ind på <a href="https://aistudio.google.com/apikey">Google AI Studio</a> med din Google-konto, og godkend vilkårene. Google kræver, at du er fyldt 18 år.</li><li>Klik på <strong>Create API key</strong>. Er du ny, har du måske allerede fået en; den står på listen.</li><li>Klik på <strong>Set up billing</strong> ud for nøglen for at betale efter forbrug (mindst 5 $ på forhånd). På det gratis niveau må Google bruge det, du sender, til at forbedre sine produkter, og i EU, Schweiz og Storbritannien kræver Googles vilkår betaling, når en app bruger Gemini.</li><li>Kopiér nøglen.</li></ol>
+<h2 id="chat-med-ai">Chat med AI<a class="anchor" href="#chat-med-ai" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Chat med AI</strong> i menuen ⋯ er en samtale ved siden af arket.</p>
+<figure class="screenshot"><a href="billeder/chat.png"><img src="billeder/chat.png" alt="Chat med AI er åben til højre for et kredsløb." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>En ny samtale ved siden af arket.</figcaption></figure>
+<ul><li><strong>Tegn kredsløb</strong> tegner et analogt kredsløb ud fra det, du skriver, også med komponenter fra biblioteket.</li><li><strong>Spørg om arket</strong> svarer fx på, hvorfor noget ikke virker.</li></ul>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/network-dark.svg"><img src="billeder/network.svg" alt="Et kredsløb med en kilde og tre modstande." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>»Tegn kredsløb« sætter rigtige symboler på arket.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/recognized-dark.svg"><img src="billeder/recognized.svg" alt="Et genkendt kredsløb med symboler og værdier." width="576" height="320" loading="lazy" decoding="async"></picture><figcaption>Genkend giver det samme slags kredsløb ud fra en tegning.</figcaption></figure></div>
+<p>Hvert ark har sine egne samtaler. Med ✎ starter du en ny, og de gamle ligger i menuen øverst.</p>
+<h2 id="noeglen-paa-dine-andre-enheder">Nøglen på dine andre enheder<a class="anchor" href="#noeglen-paa-dine-andre-enheder" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Nøglen gemmes i nøgleringen og aldrig i dine dokumenter. Er <strong>Adgangskoder og nøglering</strong> slået til under iCloud i enhedens indstillinger, får dine andre enheder den af sig selv. Fjerner du den ét sted, forsvinder den alle steder.</p>
+<h2 id="hvad-der-sendes">Hvad der sendes<a class="anchor" href="#hvad-der-sendes" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>Første gang spørger appen, om den må sende. Det kan ændres under Indstillinger.</li><li>Tegninger, spørgsmål og det, der er på arket, sendes kun, når du bruger Genkend eller Chat med AI.</li></ul>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="recognize.html"><span>Forrige</span>Genkend en tegning</a><a class="next" rel="next" href="library.html"><span>Næste</span>Biblioteket</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#tilfoej-en-ai">Tilføj en AI</a></li><li class="level2"><a href="#saadan-faar-du-en-noegle">Sådan får du en nøgle</a></li><li class="level3"><a href="#claude-anthropic">Claude (Anthropic)</a></li><li class="level3"><a href="#chatgpt-openai">ChatGPT (OpenAI)</a></li><li class="level3"><a href="#gemini-google">Gemini (Google)</a></li><li class="level2"><a href="#chat-med-ai">Chat med AI</a></li><li class="level2"><a href="#noeglen-paa-dine-andre-enheder">Nøglen på dine andre enheder</a></li><li class="level2"><a href="#hvad-der-sendes">Hvad der sendes</a></li></ul></nav>
+</div>
+</body>
+</html>

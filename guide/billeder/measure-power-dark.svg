@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#282624" d="M0 0H720V320H0z"/>
+<path fill="#000000" fill-opacity="0.43" fill-rule="evenodd" d="M0 0H720V320H0zM-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.36" stroke-width="1.5" stroke-dasharray="1.5 18.5" d="M19.25 20H180.75M219.25 20H380.75M419.25 20H580.75M619.25 20H720.75M19.25 40H180.75M219.25 40H380.75M419.25 40H580.75M619.25 40H720.75M19.25 60H180.75M219.25 60H380.75M419.25 60H580.75M619.25 60H720.75M19.25 80H180.75M219.25 80H380.75M419.25 80H580.75M619.25 80H720.75M19.25 100H180.75M219.25 100H380.75M419.25 100H580.75M619.25 100H720.75M19.25 120H180.75M219.25 120H380.75M419.25 120H580.75M619.25 120H720.75M19.25 140H180.75M219.25 140H380.75M419.25 140H580.75M619.25 140H720.75M19.25 160H180.75M219.25 160H380.75M419.25 160H580.75M619.25 160H720.75M19.25 180H180.75M219.25 180H380.75M419.25 180H580.75M619.25 180H720.75M19.25 220H180.75M219.25 220H380.75M419.25 220H580.75M619.25 220H720.75M19.25 240H180.75M219.25 240H380.75M419.25 240H580.75M619.25 240H720.75M19.25 260H180.75M219.25 260H380.75M419.25 260H580.75M619.25 260H720.75M19.25 280H180.75M219.25 280H380.75M419.25 280H580.75M619.25 280H720.75M19.25 300H180.75M219.25 300H380.75M419.25 300H580.75M619.25 300H720.75M19.25 320H180.75M219.25 320H380.75M419.25 320H580.75M619.25 320H720.75"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 17.5" d="M-1.25 0H721.25M-1.25 200H721.25"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 197.5" d="M-1.25 20H601.25M-1.25 40H601.25M-1.25 60H601.25M-1.25 80H601.25M-1.25 100H601.25M-1.25 120H601.25M-1.25 140H601.25M-1.25 160H601.25M-1.25 180H601.25M-1.25 220H601.25M-1.25 240H601.25M-1.25 260H601.25M-1.25 280H601.25M-1.25 300H601.25M-1.25 320H601.25"/>
+<path fill="none" stroke="#74c294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M80 120L80 60L120 60"/>
+<path fill="none" stroke="#74c294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M200 60L260 60L260 120"/>
+<path fill="none" stroke="#74c294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M260 60L500 60L500 120"/>
+<path fill="none" stroke="#74c294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M80 200L80 260L500 260L500 200"/>
+<path fill="none" stroke="#74c294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M260 200L260 260"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M80 200L80 180M80 140L80 120"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 160A20 20 0 1 1 100 160A20 20 0 1 1 60 160z"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M74.4 150.4L85.6 150.4M80 144.8L80 156M74.4 169.6L85.6 169.6"/>
+<text xml:space="preserve" x="104" y="157.12"><tspan fill="#ece8e1" font-size="12" font-weight="500">S1</tspan></text>
+<text xml:space="preserve" x="104" y="171.4"><tspan fill="#ece8e1" font-size="12" font-weight="500">24 V</tspan></text>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M120 60L140 60M180 60L200 60"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M140 52L180 52L180 68L140 68z"/>
+<text xml:space="preserve" x="160" y="35.12" text-anchor="middle"><tspan fill="#ece8e1" font-size="12" font-weight="500">R1</tspan></text>
+<text xml:space="preserve" x="160" y="93.4" text-anchor="middle"><tspan fill="#ece8e1" font-size="12" font-weight="500">1 kΩ</tspan></text>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M260 120L260 140M260 180L260 200"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M268 140L268 180L252 180L252 140z"/>
+<text xml:space="preserve" x="284" y="157.12"><tspan fill="#ece8e1" font-size="12" font-weight="500">R2</tspan></text>
+<text xml:space="preserve" x="284" y="171.4"><tspan fill="#ece8e1" font-size="12" font-weight="500">3 kΩ</tspan></text>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M500 120L500 140M500 180L500 200"/>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M508 140L508 180L492 180L492 140z"/>
+<text xml:space="preserve" x="524" y="157.12"><tspan fill="#ece8e1" font-size="12" font-weight="500">R3</tspan></text>
+<text xml:space="preserve" x="524" y="171.4"><tspan fill="#ece8e1" font-size="12" font-weight="500">1,5 kΩ</tspan></text>
+<path fill="#ddb45c" fill-opacity="0.06" d="M28 160A52 52 0 1 1 132 160A52 52 0 1 1 28 160z"/>
+<path fill="none" stroke="#ddb45c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M28 160A52 52 0 1 1 132 160A52 52 0 1 1 28 160z"/>
+<text xml:space="preserve" x="120.44" y="116.68"><tspan fill="#ddb45c" font-size="12" font-weight="600">P</tspan><tspan fill="#ddb45c" font-size="8.4" font-weight="600" dy="3">S1</tspan><tspan fill="#a8a299" font-size="12" font-weight="600" font-style="italic" dy="-3"> = -288 mW (afgiver)</tspan></text>
+<path fill="#ddb45c" fill-opacity="0.06" d="M448 160A52 52 0 1 1 552 160A52 52 0 1 1 448 160z"/>
+<path fill="none" stroke="#ddb45c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M448 160A52 52 0 1 1 552 160A52 52 0 1 1 448 160z"/>
+<text xml:space="preserve" x="540.44" y="116.68"><tspan fill="#ddb45c" font-size="12" font-weight="600">P</tspan><tspan fill="#ddb45c" font-size="8.4" font-weight="600" dy="3">R3</tspan><tspan fill="#a8a299" font-size="12" font-weight="600" font-style="italic" dy="-3"> = 96 mW</tspan></text>
+<path fill="none" stroke="#e58f88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M80 260L80 274M92 274L68 274M87.6 279L72.4 279M83.2 284L76.8 284"/>
+<path fill="#74c294" d="M256 60A4 4 0 1 1 264 60A4 4 0 1 1 256 60zM76 260A4 4 0 1 1 84 260A4 4 0 1 1 76 260zM256 260A4 4 0 1 1 264 260A4 4 0 1 1 256 260z"/>
+</svg>

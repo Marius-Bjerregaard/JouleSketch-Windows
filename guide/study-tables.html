@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dine egne tabeller og diagrammer – JouleSketch</title>
+<meta name="description" content="Med study mode bliver et digitalt ark en ren tegning, og Analyse giver dig tomme tabeller, du selv udfylder.">
+<link rel="alternate" hreflang="en" href="../en/guide/study-tables.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/study-tables.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details open><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html" aria-current="page">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Digitale kredsløb</p>
+<h1>Dine egne tabeller og diagrammer</h1>
+<p class="lead">Med study mode bliver et digitalt ark en ren tegning, og Analyse giver dig tomme tabeller, du selv udfylder.</p>
+<p>Slå <strong>Study mode</strong> til i menuen <strong>Værktøj</strong>, og åbn <strong>Analyse</strong>. Det, du skriver, gemmes i filen, for hele arket og for hver gruppe for sig.</p>
+<figure class="screenshot"><a href="billeder/egne-tabeller.png"><img src="billeder/egne-tabeller.png" alt="Et digitalt ark i study mode med en tabel, hvor nogle felter er tomme." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Din egen sandhedstabel, halvt udfyldt.</figcaption></figure>
+<h2 id="under-rapport-kredsloeb">Under Rapport › Kredsløb<a class="anchor" href="#under-rapport-kredsloeb" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="egen-sandhedstabel">Egen sandhedstabel<a class="anchor" href="#egen-sandhedstabel" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Alle kombinationer af indgangene står der, og udgangenes felter er tomme. Klik på et felt for at skifte mellem tomt, 0, 1 og X.</p>
+<h3 id="egne-karnaugh-kort">Egne Karnaugh-kort<a class="anchor" href="#egne-karnaugh-kort" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Vælg 2–4 variable og udgangens navn. <strong>Tilføj kort</strong> giver et kort mere.</li><li>Klik 0, 1 eller X ind, eller brug <strong>Fyld ud fra egen sandhedstabel</strong>.</li><li>Programmet finder grupperne og skriver det mindste udtryk som SOP eller POS.</li></ol>
+<figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/tabel-karnaugh-dark.png"><img src="billeder/tabel-karnaugh.png" alt="Et Karnaugh-kort med to farvede grupper." width="248" height="154" loading="lazy" decoding="async"></picture><figcaption>Når felterne er udfyldt, finder programmet grupperne.</figcaption></figure>
+<h2 id="under-rapport-tilstande">Under Rapport › Tilstande<a class="anchor" href="#under-rapport-tilstande" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="eget-tidsdiagram">Eget tidsdiagram<a class="anchor" href="#eget-tidsdiagram" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Clocken er tegnet, og der er en række for hvert flag, hver indgang og hver udgang.</p>
+<ul><li>Klik i en række for at skifte en halv periode, eller træk hen ad den for at tegne den samme værdi over flere.</li><li>Klik på en rækkes navn for at lade den skifte af sig selv, fx Q0 hver periode.</li><li>Mangler du en række, så skriv navnet under <strong>Ny række</strong>. Rækker fjernes under <strong>Fjern række</strong>.</li></ul>
+<h3 id="egen-tilstandstabel">Egen tilstandstabel<a class="anchor" href="#egen-tilstandstabel" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Nuværende tilstand og indgange står der, og næste tilstand (Q⁺) og udgangene er tomme. I kolonnen <strong>T</strong> skriver du tilstandens navn og i <strong>T⁺</strong> navnet på den næste. Træk i håndtagene for at flytte kolonner og rækker, fx så rækkerne går 00, 01, 11, 10.</p>
+<h3 id="eget-tilstandsdiagram">Eget tilstandsdiagram<a class="anchor" href="#eget-tilstandsdiagram" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Det starter med en cirkel for hver kombination af flagene. Træk i en cirkel for at flytte den, og klik på den for at ændre navn og kode eller lave <strong>Ny pil herfra</strong>. Klik på en pils betingelse for at skrive den, fx M=1.</p>
+<h2 id="ekstra-kolonner">Ekstra kolonner<a class="anchor" href="#ekstra-kolonner" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Skriv et navn under tabellen for at tilføje en kolonne med 0/1, med tekst eller med alle kombinationer. <strong>Fjern kolonne</strong> tager en væk, og <strong>Hent de fjernede kolonner igen</strong> bringer den tilbage.</p>
+<h2 id="tag-dem-med-videre">Tag dem med videre<a class="anchor" href="#tag-dem-med-videre" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Sæt på arket</strong> lægger tabellen eller diagrammet på arket.</li><li><strong>Kopiér som tekst</strong> bliver til en tabel i Word, Pages og regneark.</li><li><strong>Kopiér som LaTeX</strong> giver et tabular-miljø.</li><li>På en <a href="report.html">rapport</a> ligger de under <strong>Indsæt</strong>.</li></ul>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="flip-flop-calculator.html"><span>Forrige</span>Flip-flop-lommeregneren</a><a class="next" rel="next" href="logic-sheet.html"><span>Næste</span>Logikark</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#under-rapport-kredsloeb">Under Rapport › Kredsløb</a></li><li class="level3"><a href="#egen-sandhedstabel">Egen sandhedstabel</a></li><li class="level3"><a href="#egne-karnaugh-kort">Egne Karnaugh-kort</a></li><li class="level2"><a href="#under-rapport-tilstande">Under Rapport › Tilstande</a></li><li class="level3"><a href="#eget-tidsdiagram">Eget tidsdiagram</a></li><li class="level3"><a href="#egen-tilstandstabel">Egen tilstandstabel</a></li><li class="level3"><a href="#eget-tilstandsdiagram">Eget tilstandsdiagram</a></li><li class="level2"><a href="#ekstra-kolonner">Ekstra kolonner</a></li><li class="level2"><a href="#tag-dem-med-videre">Tag dem med videre</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteket – JouleSketch</title>
+<meta name="description" content="Her ligger alt det, der ikke er i paletten: op-amps, transistorer, flip-flops og rigtige IC&#x27;er.">
+<link rel="alternate" hreflang="en" href="../en/guide/library.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/library.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details open><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html" aria-current="page">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Komponenter og biblioteker</p>
+<h1>Biblioteket</h1>
+<p class="lead">Her ligger alt det, der ikke er i paletten: op-amps, transistorer, flip-flops og rigtige IC'er.</p>
+<h2 id="hent-en-komponent">Hent en komponent<a class="anchor" href="#hent-en-komponent" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Åbn <strong>Bibliotek</strong> med knappen til venstre for paletten.</li><li>Vælg en kategori, eller søg.</li><li>Klik på en komponent for at se, hvad den er, og dens værdier.</li><li>Vælg <strong>Placér på arket</strong>, og klik på arket. <kbd>R</kbd> roterer den først.</li><li>Forbind ledninger til dens ben.</li></ol>
+<div class="pictures"><figure class="screenshot"><a href="billeder/bibliotek.png"><img src="billeder/bibliotek.png" alt="Kategorier til venstre, fliser i midten og et kort med den valgte komponent." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Biblioteket til analoge ark.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/op-amp-dark.svg"><img src="billeder/op-amp.svg" alt="En inverterende forstærker, hvor udgangen er regnet ud." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>En operationsforstærker på arket med sine modstande.</figcaption></figure></div>
+<p>Stjernen lægger en komponent under <strong>Favoritter</strong>. Dine egne står under <strong>Mine</strong>.</p>
+<h2 id="hvad-der-foelger-med">Hvad der følger med<a class="anchor" href="#hvad-der-foelger-med" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="til-analoge-ark">Til analoge ark<a class="anchor" href="#til-analoge-ark" aria-hidden="true" tabindex="-1">#</a></h3>
+<ul><li>Operationsforstærkere: ideel, almindelig, LM741 og LM358</li><li>NPN- og PNP-transistorer</li></ul>
+<p>Potentiometeret og zenerdioden er i <a href="palette.html">paletten</a>.</p>
+<h3 id="til-digitale-ark">Til digitale ark<a class="anchor" href="#til-digitale-ark" aria-hidden="true" tabindex="-1">#</a></h3>
+<div class="table"><table><thead><tr><th scope="col">Kategori</th><th scope="col">Generiske</th><th scope="col">Rigtige kredse</th></tr></thead><tbody><tr><td>Gates</td><td></td><td>7400, 7402, 7404, 7408, 7432, 7486, 74HC00, 4001, 4011, 4069</td></tr><tr><td>Aritmetik</td><td>Halvadder, heladder</td><td>7483, 74283, 74HC283</td></tr><tr><td>Multiplexere og dekodere</td><td>2-til-1 og 4-til-1 multiplexer, 2-til-4 og 3-til-8 dekoder</td><td>74157, 74HC138</td></tr><tr><td>Flip-flops og latches</td><td>D, JK, T og SR</td><td>74HC74, 74HC112</td></tr><tr><td>Tællere</td><td>2-bit tællere</td><td>74HC163, 74HC393</td></tr><tr><td>Skifteregistre</td><td>4-bit skifteregister</td><td>74HC164</td></tr></tbody></table></div>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/library-digital-dark.svg"><img src="billeder/library-digital.svg" alt="Tre blokke ved siden af hinanden." width="672" height="272" loading="lazy" decoding="async"></picture><figcaption>En halvadder, en 4-til-1 multiplexer og en 7400.</figcaption></figure>
+<p>Vis kun <strong>Kredse</strong> eller <strong>Generiske</strong> øverst. Dobbeltklik på en placeret IC for at se, hvad den er bygget af.</p>
+<h2 id="pinout">Pinout<a class="anchor" href="#pinout" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>En rigtig kreds kan vises set fra oven med ben-numre, som når du skal sætte den i et fumlebræt. Skift mellem <strong>Symbol</strong> og <strong>Pinout</strong> i biblioteket, eller vælg <strong>Vis pinout</strong> i egenskaberne på arket.</p>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/pinout-7400-dark.svg"><img src="billeder/pinout-7400.svg" alt="En kreds set fra oven med 14 nummererede ben og gatene indeni." width="624" height="326" loading="lazy" decoding="async"></picture><figcaption>7400: fire NAND-gates.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/pinout-74hc74-dark.svg"><img src="billeder/pinout-74hc74.svg" alt="En kreds set fra oven med benenes navne." width="624" height="266" loading="lazy" decoding="async"></picture><figcaption>74HC74: to D-flip-flops.</figcaption></figure></div>
+<p>Slå <strong>Vis forsyningsben på blokke</strong> til under Indstillinger for at få VCC og GND på alle blokke. Simuleringen bruger dem ikke.</p>
+<h2 id="vaerdier-i-en-komponent">Værdier i en komponent<a class="anchor" href="#vaerdier-i-en-komponent" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>I egenskaberne ændrer du navn og parametre, og under <strong>Model</strong> ser du, hvad den består af. En parameter kan også være 0 eller ∞ (skriv ∞, inf eller uendelig).</p>
+<ul><li><strong>Op-amp:</strong> en uendelig forstærkning gør den ideel, så V+ = V−. Slå <strong>Mætning</strong> til, så stopper udgangen ved forsyningsspændingerne.</li><li><strong>Spejlvend</strong> <kbd>V</kbd> vender den op og ned, fx så + sidder øverst som i opgaven.</li><li>Gennemgangen og Maple-koden regner komponenten som dens model, med navne som <code>Rin_{U1}</code>.</li><li>Modellen er ikke tegnet plant, så maskemetoden kan ikke bruges med den.</li></ul>
+<h2 id="flyt-dit-bibliotek">Flyt dit bibliotek<a class="anchor" href="#flyt-dit-bibliotek" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Eksportér…</strong> gemmer dine komponenter i en fil, og <strong>Importér…</strong> henter dem på en anden computer eller iPad.</li><li>Med iCloud følger biblioteket selv med til dine andre enheder.</li><li>En komponent gemmes også i det dokument, den bruges i, så dokumentet åbner ens alle steder.</li></ul>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="ai.html"><span>Forrige</span>Brug din egen AI</a><a class="next" rel="next" href="blocks.html"><span>Næste</span>Byg dine egne blokke</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#hent-en-komponent">Hent en komponent</a></li><li class="level2"><a href="#hvad-der-foelger-med">Hvad der følger med</a></li><li class="level3"><a href="#til-analoge-ark">Til analoge ark</a></li><li class="level3"><a href="#til-digitale-ark">Til digitale ark</a></li><li class="level2"><a href="#pinout">Pinout</a></li><li class="level2"><a href="#vaerdier-i-en-komponent">Værdier i en komponent</a></li><li class="level2"><a href="#flyt-dit-bibliotek">Flyt dit bibliotek</a></li></ul></nav>
+</div>
+</body>
+</html>

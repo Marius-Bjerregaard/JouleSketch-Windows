@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byg dine egne blokke – JouleSketch</title>
+<meta name="description" content="En blok er en firkant med ben, som en IC. Du bygger selv, hvad der er i den.">
+<link rel="alternate" hreflang="en" href="../en/guide/blocks.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/blocks.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details open><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html" aria-current="page">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Komponenter og biblioteker</p>
+<h1>Byg dine egne blokke</h1>
+<p class="lead">En blok er en firkant med ben, som en IC. Du bygger selv, hvad der er i den.</p>
+<h2 id="lav-en-blok">Lav en blok<a class="anchor" href="#lav-en-blok" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Placér en <strong>Blok</strong> <kbd>3</kbd> på et digitalt ark.</li><li>Skriv dens indgange og udgange i egenskaberne, ét navn pr. linje. En tom linje giver et mellemrum.</li><li>Dobbeltklik på blokken for at gå ind i den. Der står en indgang og en udgang for hvert ben.</li><li>Byg med gates og flip-flops mellem dem.</li><li>Gå ud igen med vejen øverst (Ark › U1), <kbd>Esc</kbd> eller <kbd>E</kbd>.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/block-dark.svg"><img src="billeder/block.svg" alt="En blok med to indgange og to udgange. Ledningerne med et 1 er orange." width="688" height="160" loading="lazy" decoding="async"></picture><figcaption>Udefra: en halvadder med A og B til venstre.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/block-inside-dark.svg"><img src="billeder/block-inside.svg" alt="Gates mellem blokkens indgange og udgange." width="608" height="416" loading="lazy" decoding="async"></picture><figcaption>Indeni: det, den er bygget af.</figcaption></figure></div>
+<p>Blokken hedder U1, U2 … og kan omdøbes. Den regnes med i simuleringen og sandhedstabellen, og blokke kan ligge inde i blokke. En blok uden indhold har ingen værdi på udgangene.</p>
+<h2 id="benene">Benene<a class="anchor" href="#benene" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>Benene bestemmes kun i egenskaberne. Tilføjer, omdøber eller sletter du et ben, følger indholdet med, næste gang du går ind.</li><li>Et ben, der hedder CLK (eller 1CLK, 2CLK …), får clock-trekanten. En cirkel på det betyder faldende flanke.</li><li>Hver kopi af en blok har sine egne flip-flops. Clocks og flag sættes ude på arket.</li></ul>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/falling-edge-dark.svg"><img src="billeder/falling-edge.svg" alt="To flip-flops med clock-trekant. Den højre har en lille cirkel." width="414" height="162" loading="lazy" decoding="async"></picture><figcaption>Trekanten er clocken, og cirklen betyder faldende flanke.</figcaption></figure>
+<h2 id="gem-den-til-senere">Gem den til senere<a class="anchor" href="#gem-den-til-senere" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Åbn blokkens egenskaber.</li><li>Vælg kategorien, og om den er generisk.</li><li>Klik på <strong>Gem i biblioteket</strong>. Du kan også markere blokken på arket og vælge <strong>Gem markeret</strong> i biblioteket.</li></ol>
+<p>Importerer du en blok med samme navn som en, du har, erstatter den din.</p>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="library.html"><span>Forrige</span>Biblioteket</a><a class="next" rel="next" href="own-components.html"><span>Næste</span>Lav en komponent med AI</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#lav-en-blok">Lav en blok</a></li><li class="level2"><a href="#benene">Benene</a></li><li class="level2"><a href="#gem-den-til-senere">Gem den til senere</a></li></ul></nav>
+</div>
+</body>
+</html>

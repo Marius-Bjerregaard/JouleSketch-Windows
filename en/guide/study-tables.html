@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your own tables and diagrams – JouleSketch</title>
+<meta name="description" content="With study mode a digital sheet is only a drawing, and Analysis gives you empty tables to fill in yourself.">
+<link rel="alternate" hreflang="da" href="../../guide/study-tables.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/study-tables.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details open><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html" aria-current="page">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Digital Circuits</p>
+<h1>Your own tables and diagrams</h1>
+<p class="lead">With study mode a digital sheet is only a drawing, and Analysis gives you empty tables to fill in yourself.</p>
+<p>Turn on <strong>Study mode</strong> in the <strong>Tools</strong> menu, and open <strong>Analysis</strong>. What you enter is saved in the file, for the whole sheet and for each group separately.</p>
+<figure class="screenshot"><a href="billeder/egne-tabeller.png"><img src="billeder/egne-tabeller.png" alt="A digital sheet in study mode with a table where some cells are empty." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Your own truth table, half filled in.</figcaption></figure>
+<h2 id="under-report-circuit">Under Report › Circuit<a class="anchor" href="#under-report-circuit" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="custom-truth-table">Custom truth table<a class="anchor" href="#custom-truth-table" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Every combination of the inputs is there, and the outputs’ cells are empty. Click a cell to switch between empty, 0, 1, and X.</p>
+<h3 id="custom-karnaugh-maps">Custom Karnaugh maps<a class="anchor" href="#custom-karnaugh-maps" aria-hidden="true" tabindex="-1">#</a></h3>
+<ol><li>Choose 2–4 variables and the output’s name. <strong>Add Map</strong> gives another map.</li><li>Click in 0, 1, or X, or use <strong>Fill In from Your Own Truth Table</strong>.</li><li>The app finds the groups and writes the simplest expression as SOP or POS.</li></ol>
+<figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/tabel-karnaugh-dark.png"><img src="../../guide/billeder/tabel-karnaugh.png" alt="A Karnaugh map with two colored groups." width="248" height="154" loading="lazy" decoding="async"></picture><figcaption>Once the cells are filled in, the app finds the groups.</figcaption></figure>
+<h2 id="under-report-states">Under Report › States<a class="anchor" href="#under-report-states" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="custom-timing-diagram">Custom timing diagram<a class="anchor" href="#custom-timing-diagram" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>The clock is drawn, and there’s a row for every flag, every input, and every output.</p>
+<ul><li>Click in a row to switch half a period, or drag along it to draw the same value over several.</li><li>Click a row’s name to let it change by itself, for example Q0 every period.</li><li>If you’re missing a row, enter its name under <strong>New Row</strong>. Rows are removed under <strong>Remove Row</strong>.</li></ul>
+<h3 id="custom-state-table">Custom state table<a class="anchor" href="#custom-state-table" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>The present state and inputs are there, and the next state (Q⁺) and the outputs are empty. In the column <strong>T</strong> you write the state’s name and in <strong>T⁺</strong> the name of the next one. Drag the handles to move columns and rows, for example so the rows go 00, 01, 11, 10.</p>
+<h3 id="custom-state-diagram">Custom state diagram<a class="anchor" href="#custom-state-diagram" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>It starts with a circle for every combination of the flags. Drag a circle to move it, and click it to change its name and code or make a <strong>New Arrow from Here</strong>. Click an arrow’s condition to write it, for example M=1.</p>
+<h2 id="extra-columns">Extra columns<a class="anchor" href="#extra-columns" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Enter a name below the table to add a column with 0/1, with text, or with every combination. <strong>Remove Column</strong> takes one away, and <strong>Restore Removed Columns</strong> brings it back.</p>
+<h2 id="take-them-with-you">Take them with you<a class="anchor" href="#take-them-with-you" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li><strong>Place on Sheet</strong> puts the table or diagram on the sheet.</li><li><strong>Copy as Text</strong> becomes a table in Word, Pages, and spreadsheets.</li><li><strong>Copy as LaTeX</strong> gives a tabular environment.</li><li>In a <a href="report.html">report</a> they’re under <strong>Insert</strong>.</li></ul>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="flip-flop-calculator.html"><span>Previous</span>The flip-flop calculator</a><a class="next" rel="next" href="logic-sheet.html"><span>Next</span>Logic sheet</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#under-report-circuit">Under Report › Circuit</a></li><li class="level3"><a href="#custom-truth-table">Custom truth table</a></li><li class="level3"><a href="#custom-karnaugh-maps">Custom Karnaugh maps</a></li><li class="level2"><a href="#under-report-states">Under Report › States</a></li><li class="level3"><a href="#custom-timing-diagram">Custom timing diagram</a></li><li class="level3"><a href="#custom-state-table">Custom state table</a></li><li class="level3"><a href="#custom-state-diagram">Custom state diagram</a></li><li class="level2"><a href="#extra-columns">Extra columns</a></li><li class="level2"><a href="#take-them-with-you">Take them with you</a></li></ul></nav>
+</div>
+</body>
+</html>

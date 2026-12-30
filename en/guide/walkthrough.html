@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walkthrough and Maple – JouleSketch</title>
+<meta name="description" content="See the calculation step by step with formulas you can follow or check your own against.">
+<link rel="alternate" hreflang="da" href="../../guide/walkthrough.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/walkthrough.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details open><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html" aria-current="page">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analog Circuits</p>
+<h1>Walkthrough and Maple</h1>
+<p class="lead">See the calculation step by step with formulas you can follow or check your own against.</p>
+<h2 id="open-the-walkthrough">Open the walkthrough<a class="anchor" href="#open-the-walkthrough" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Click <strong>Walkthrough</strong> in the toolbar. If values are missing, the button shows which.</li><li>Choose the method at the top.</li><li>If the sheet has <a href="groups.html">groups</a>, you can take just one of them.</li></ol>
+<div class="pictures"><figure class="screenshot"><a href="billeder/gennemgang.png"><img src="billeder/gennemgang.png" alt="A circuit on the left and its equations on the right." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>The walkthrough beside the sheet.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/nodes-dark.svg"><img src="billeder/nodes.svg" alt="The circuit with your own voltage node VA and an open ring named VB." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Meanwhile the sheet has the same names at the nodes as the equations. The open ring is a point you haven’t placed yourself.</figcaption></figure></div>
+<p>On an iPad it opens <strong>beside the sheet</strong> and follows along as you edit. The button next to the cross shows it in a window instead, and the button in the window puts it back. On a Mac you also choose between a window and side by side.</p>
+<h2 id="the-methods">The methods<a class="anchor" href="#the-methods" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Method</th><th scope="col">What it does</th><th scope="col">Needs</th></tr></thead><tbody><tr><td><strong>Nodal</strong></td><td>Kirchhoff’s current law at every node</td><td></td></tr><tr><td><strong>Mesh</strong></td><td>Kirchhoff’s voltage law around every mesh</td><td>No wires that cross</td></tr><tr><td><strong>Superposition</strong></td><td>Each source on its own, and the contributions added up</td><td></td></tr><tr><td><strong>Ohm and Kirchhoff</strong></td><td>One step at a time, only those that lead to what you ask for</td><td></td></tr><tr><td><strong>Series/Parallel</strong></td><td>The total resistance seen from the source, and back with voltage and current dividers</td><td>One source and resistors</td></tr><tr><td><strong>Thevenin/Norton</strong></td><td>Voc, Rt, Isc, the equivalents, and the largest power</td><td>A Req in the drawing</td></tr><tr><td><strong>Total Resistance</strong></td><td>The resistors added up step by step</td><td>A Req in the drawing</td></tr><tr><td><strong>Transient (RC/RL)</strong></td><td>Charging and discharging over time</td><td>A switch that changes at t = 0</td></tr><tr><td><strong>Operational amplifier</strong></td><td>V+ = V−, the currents, and Vo step by step</td><td>An ideal op-amp with negative feedback</td></tr><tr><td><strong>Load Line</strong></td><td>The rest of the circuit as Vt and Rt, the line’s two points, and the operating point</td><td>One diode, LED, or transistor</td></tr><tr><td><strong>Power</strong></td><td>P = V · I for every component, and whether it delivers or absorbs</td><td></td></tr></tbody></table></div>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/measure-mesh-dark.svg"><img src="billeder/measure-mesh.svg" alt="Two round arrows, one in each mesh." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>The mesh method uses the mesh currents you have placed.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/equivalent-dark.svg"><img src="../../guide/billeder/equivalent.svg" alt="A Req between two points." width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>Thevenin/Norton and Equivalent Resistance use a Req.</figcaption></figure></div>
+<p>If a method doesn’t fit the circuit, it says why.</p>
+<ul><li><strong>Total Resistance</strong> sends a test current of 1 A through the network when it can’t be split into series and parallel, for example a bridge.</li><li><strong>Operational amplifier</strong> also finds the slope of the output when there’s only a capacitor from the output to − (an integrator).</li><li><strong>Load Line</strong> shows the swing and the gain when there’s a signal generator.</li></ul>
+<aside class="note"><strong>Note</strong><p>If a component has no value, but the known voltages and currents give it, the walkthrough finds it first and then calculates the circuit as usual.</p></aside>
+<h2 id="copy-to-maple">Copy to Maple<a class="anchor" href="#copy-to-maple" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>On a Mac, the <strong>Maple code</strong> is below the walkthrough: known values with units, named equations, and the results you’ve asked for.</p>
+<figure class="screenshot"><a href="billeder/maple.png"><img src="billeder/maple.png" alt="The walkthrough on a Mac, scrolled down to the Maple code." width="800" height="500" loading="lazy" decoding="async"></a><figcaption>The Maple code below the walkthrough.</figcaption></figure>
+<ul><li><strong>Copy to Maple</strong> puts the calculation into a worksheet as 2-D Math with lowered names and fractions.</li><li><strong>Copy as Text</strong> gives ordinary Maple code.</li><li>The button by each equation copies only that one. On iPad and iPhone, hold your finger on the equation.</li></ul>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="curves.html"><span>Previous</span>Diodes, transistors, and curves</a><a class="next" rel="next" href="study-mode.html"><span>Next</span>Study mode</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#open-the-walkthrough">Open the walkthrough</a></li><li class="level2"><a href="#the-methods">The methods</a></li><li class="level2"><a href="#copy-to-maple">Copy to Maple</a></li></ul></nav>
+</div>
+</body>
+</html>

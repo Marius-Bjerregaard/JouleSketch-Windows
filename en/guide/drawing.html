@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free drawing – JouleSketch</title>
+<meta name="description" content="Draw and write by hand on the sheet with a mouse, a finger, or Apple Pencil.">
+<link rel="alternate" hreflang="da" href="../../guide/drawing.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/drawing.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details open><summary>Draw and Recognize</summary><ul><li><a href="drawing.html" aria-current="page">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Draw and Recognize</p>
+<h1>Free drawing</h1>
+<p class="lead">Draw and write by hand on the sheet with a mouse, a finger, or Apple Pencil.</p>
+<p>Lines are only notes and mean nothing to the calculation until you <a href="recognize.html">recognize</a> them.</p>
+<h2 id="draw">Draw<a class="anchor" href="#draw" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Click <strong>Draw</strong>, the pencil to the right of the palette. The palette switches to pens, colors, and thicknesses.</li><li>Draw on the sheet.</li><li>Click the pencil at the end of the palette to return to the tools.</li></ol>
+<figure class="screenshot"><a href="billeder/pen.png"><img src="billeder/pen.png" alt="The sheet with pens, colors, and widths at the bottom." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>The pen’s palette.</figcaption></figure>
+<p><strong>The highlighter</strong> lies below the circuit, so it doesn’t cover it.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/pen-notes-dark.svg"><img src="billeder/pen-notes.svg" alt="The voltage divider with a red ring around R2 and a highlight at R1." width="400" height="300" loading="lazy" decoding="async"></picture><figcaption>Red pen on top of the circuit and a highlight below it.</figcaption></figure>
+<h2 id="neat-shapes">Neat shapes<a class="anchor" href="#neat-shapes" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Hold the pen still for a moment before you lift it. The line then becomes a straight line, arrow, arc, circle, rectangle, or triangle. Keep dragging to change its size. <strong>Undo</strong> gives you the line as you drew it.</p>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/shape-before-dark.svg"><img src="../../guide/billeder/shape-before.svg" alt="An uneven circle." width="280" height="240" loading="lazy" decoding="async"></picture><figcaption>Drawn by hand.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/shape-after-dark.svg"><img src="../../guide/billeder/shape-after.svg" alt="A round circle." width="280" height="240" loading="lazy" decoding="async"></picture><figcaption>After the pen has been held still.</figcaption></figure></div>
+<h2 id="erase">Erase<a class="anchor" href="#erase" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Choose <strong>Eraser</strong>, and decide how much it takes:</p>
+<div class="table"><table><thead><tr><th scope="col">Choice</th><th scope="col">What’s erased</th></tr></thead><tbody><tr><td><strong>Whole Line</strong></td><td>All of the line you hit</td></tr><tr><td><strong>Only What’s Touched</strong></td><td>Only the piece the eraser passes over</td></tr></tbody></table></div>
+<p>On an iPhone, tap the eraser again to choose. The choice is remembered and goes for every eraser, also on logic sheets, and when Apple Pencil switches to the eraser. If you hold <kbd>⌘</kbd> on a keyboard, it always takes whole lines on a circuit’s sheet.</p>
+<p>The eraser also deletes whole symbols and the pieces of wire it touches, from bend to bend. They light up and are deleted when you lift it. Turn on <strong>Erase only the drawing</strong> to leave the circuit alone.</p>
+<p><strong>Scribble out:</strong> a dense scribble with the pen deletes what it covers.</p>
+<h2 id="select-with-the-lasso">Select with the lasso<a class="anchor" href="#select-with-the-lasso" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Choose <strong>the lasso</strong> <kbd>H</kbd>, and draw a loop around an area. The lines, symbols, and wires in it are selected. Drag inside the frame to move it all, or choose <strong>Copy</strong> or <strong>Delete</strong>. Hold <kbd>⇧</kbd> and drag diagonally to get a rectangle instead of a loop.</p>
+<h2 id="write-a-value-by-hand">Write a value by hand<a class="anchor" href="#write-a-value-by-hand" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Write a value next to a component, for example 5Ω or 10k, and click the suggestion. Drawn symbols can be suggested too. Both are chosen in Settings.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="logic-sheet.html"><span>Previous</span>Logic sheet</a><a class="next" rel="next" href="recognize.html"><span>Next</span>Recognize a drawing</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#draw">Draw</a></li><li class="level2"><a href="#neat-shapes">Neat shapes</a></li><li class="level2"><a href="#erase">Erase</a></li><li class="level2"><a href="#select-with-the-lasso">Select with the lasso</a></li><li class="level2"><a href="#write-a-value-by-hand">Write a value by hand</a></li></ul></nav>
+</div>
+</body>
+</html>

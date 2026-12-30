@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digitalt kredsløb på et analogt ark – JouleSketch</title>
+<meta name="description" content="Et kredsløb fra et digitalt ark kan sættes ind på et analogt ark som en kasse med ben.">
+<link rel="alternate" hreflang="en" href="../en/guide/mixed.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/mixed.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details open><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html" aria-current="page">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Komponenter og biblioteker</p>
+<h1>Digitalt kredsløb på et analogt ark</h1>
+<p class="lead">Et kredsløb fra et digitalt ark kan sættes ind på et analogt ark som en kasse med ben.</p>
+<h2 id="saet-det-ind">Sæt det ind<a class="anchor" href="#saet-det-ind" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Læg en <strong>Gruppe</strong> <kbd>K</kbd> om kredsløbet på det digitale ark. Gruppens navn bliver kassens navn, og der skal være mindst én udgang.</li><li>Gå til det analoge ark i samme fil, og åbn <strong>Bibliotek</strong>.</li><li>Vælg gruppen under <strong>Digitale kredsløb</strong>, og klik på <strong>Placér på arket</strong>.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/mixed-group-dark.svg"><img src="billeder/mixed-group.svg" alt="En AND-gate med to indgange og en udgang i en boks." width="440" height="220" loading="lazy" decoding="async"></picture><figcaption>På det digitale ark: gruppen »Lås« om en gate.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/mixed-box-dark.svg"><img src="billeder/mixed-box.svg" alt="En kasse med benene A, B og Y, en kilde og en lysdiode, der lyser." width="558" height="315" loading="lazy" decoding="async"></picture><figcaption>På det analoge ark: gruppen som en kasse, der tænder en lysdiode.</figcaption></figure></div>
+<p>Kassen følger gruppen: ændrer du kredsløbet på det digitale ark, er kassen opdateret, når du skifter tilbage.</p>
+<h2 id="spaendinger-paa-benene">Spændinger på benene<a class="anchor" href="#spaendinger-paa-benene" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Ben</th><th scope="col">Hvad der sker</th></tr></thead><tbody><tr><td>Indgang</td><td>Læser 1, når spændingen er mindst 2,5 V mod stel. Trækker ingen strøm</td></tr><tr><td>Udgang</td><td>5 V for 1 og 0 V for 0, som en spændingskilde mod stel</td></tr></tbody></table></div>
+<p>En udgang kan fx drive en lysdiode gennem en formodstand.</p>
+<h2 id="clock">Clock<a class="anchor" href="#clock" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>En <strong>live</strong> clock tikker selv og bliver ikke et ben på kassen.</li><li>Er clocken ikke live, får kassen et ben med clockens navn. Så kan du clocke den med en kontakt, en knap eller en signalgenerator.</li></ul>
+<p>Flip-flops inde i kassen husker deres tilstand, så længe arket ikke er på pause.</p>
+<h2 id="brug-det-i-andre-filer">Brug det i andre filer<a class="anchor" href="#brug-det-i-andre-filer" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Gem i biblioteket</strong> lægger en kopi i dit bibliotek. Kopien følger ikke længere gruppen.</p>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="own-components.html"><span>Forrige</span>Lav en komponent med AI</a><a class="next" rel="next" href="text.html"><span>Næste</span>Tekstfelter, tabeller og udregninger</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#saet-det-ind">Sæt det ind</a></li><li class="level2"><a href="#spaendinger-paa-benene">Spændinger på benene</a></li><li class="level2"><a href="#clock">Clock</a></li><li class="level2"><a href="#brug-det-i-andre-filer">Brug det i andre filer</a></li></ul></nav>
+</div>
+</body>
+</html>

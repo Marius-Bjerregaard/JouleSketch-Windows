@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own blocks – JouleSketch</title>
+<meta name="description" content="A block is a box with pins, like an IC. You build what’s inside it.">
+<link rel="alternate" hreflang="da" href="../../guide/blocks.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/blocks.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details open><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html" aria-current="page">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Components and Libraries</p>
+<h1>Build your own blocks</h1>
+<p class="lead">A block is a box with pins, like an IC. You build what’s inside it.</p>
+<h2 id="make-a-block">Make a block<a class="anchor" href="#make-a-block" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Place a <strong>Block</strong> <kbd>3</kbd> on a digital sheet.</li><li>Enter its inputs and outputs in the properties, one name per line. An empty line gives a gap.</li><li>Double-click the block to go into it. There’s an input or an output for every pin.</li><li>Build with gates and flip-flops between them.</li><li>Go out again with the path at the top (Sheet › U1), <kbd>Esc</kbd>, or <kbd>E</kbd>.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/block-dark.svg"><img src="../../guide/billeder/block.svg" alt="A block with two inputs and two outputs. The wires carrying a 1 are orange." width="688" height="160" loading="lazy" decoding="async"></picture><figcaption>From the outside: a half adder with A and B on the left.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/block-inside-dark.svg"><img src="../../guide/billeder/block-inside.svg" alt="Gates between the block’s inputs and outputs." width="608" height="416" loading="lazy" decoding="async"></picture><figcaption>Inside: what it is built from.</figcaption></figure></div>
+<p>The block is called U1, U2 … and can be renamed. It’s part of the simulation and the truth table, and blocks can be inside blocks. A block without contents has no value on its outputs.</p>
+<h2 id="the-pins">The pins<a class="anchor" href="#the-pins" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>The pins are only decided in the properties. If you add, rename, or delete a pin, the contents follow the next time you go in.</li><li>A pin called CLK (or 1CLK, 2CLK …) gets the clock triangle. A circle on it means the falling edge.</li><li>Every copy of a block has its own flip-flops. Clocks and flags are placed out on the sheet.</li></ul>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/falling-edge-dark.svg"><img src="../../guide/billeder/falling-edge.svg" alt="Two flip-flops with the clock triangle. The right one has a small circle." width="414" height="162" loading="lazy" decoding="async"></picture><figcaption>The triangle is the clock, and the circle means falling edge.</figcaption></figure>
+<h2 id="save-it-for-later">Save it for later<a class="anchor" href="#save-it-for-later" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Open the block’s properties.</li><li>Choose its category, and whether it’s generic.</li><li>Click <strong>Save to Library</strong>. You can also select the block on the sheet and choose <strong>Save Selected</strong> in the library.</li></ol>
+<p>If you import a block with the same name as one you have, it replaces yours.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="library.html"><span>Previous</span>The library</a><a class="next" rel="next" href="own-components.html"><span>Next</span>Make a component with AI</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#make-a-block">Make a block</a></li><li class="level2"><a href="#the-pins">The pins</a></li><li class="level2"><a href="#save-it-for-later">Save it for later</a></li></ul></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#f4f3ef" d="M0 0H120V80H0z"/>
+<path fill="#000000" fill-opacity="0.12" fill-rule="evenodd" d="M0 0H120V80H0zM-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="1.5 18.5" d="M19.25 20H120.75M19.25 40H120.75M19.25 60H120.75M19.25 80H120.75"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" d="M-1.25 20H1.25M-1.25 40H1.25M-1.25 60H1.25M-1.25 80H1.25"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 17.5" d="M-1.25 0H121.25"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 40L36 40"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M84 40L100 40"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M84 40L83.54 44.68L82.17 49.18L79.96 53.33L76.97 56.97L73.33 59.96L69.18 62.17L64.68 63.54L60 64L55.32 63.54L50.82 62.17L46.67 59.96L43.03 56.97L40.04 53.33L37.83 49.18L36.46 44.68L36 40L36.46 35.32L37.83 30.82L40.04 26.67L43.03 23.03L46.67 20.04L50.82 17.83L55.32 16.46L60 16L64.68 16.46L69.18 17.83L73.33 20.04L76.97 23.03L79.96 26.67L82.17 30.82L83.54 35.32L84 40"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M44 40L76 40"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M68 33L76 40L68 47"/>
+</svg>

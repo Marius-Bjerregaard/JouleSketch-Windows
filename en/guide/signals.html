@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signals and oscilloscope – JouleSketch</title>
+<meta name="description" content="With a signal generator on the sheet, the app calculates with alternating voltage and can show the signals over time.">
+<link rel="alternate" hreflang="da" href="../../guide/signals.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/signals.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details open><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html" aria-current="page">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Analog Circuits</p>
+<h1>Signals and oscilloscope</h1>
+<p class="lead">With a signal generator on the sheet, the app calculates with alternating voltage and can show the signals over time.</p>
+<h2 id="the-signal-generator">The signal generator<a class="anchor" href="#the-signal-generator" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Place a <strong>Signal Generator</strong> <kbd>6</kbd>, and choose its amplitude, frequency, phase, and waveform in its properties. Capacitors and inductors now get their impedance, and voltages and currents are shown as amplitude ∠ phase.</p>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/alternating-dark.svg"><img src="billeder/alternating.svg" alt="A signal generator, a resistor, and a capacitor. VA is shown with its phase." width="480" height="320" loading="lazy" decoding="async"></picture><figcaption>A 1 kHz sine through an RC filter.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/pulses-dark.svg"><img src="billeder/pulses.svg" alt="The same circuit with a square wave." width="600" height="320" loading="lazy" decoding="async"></picture><figcaption>A square wave with a 25 % duty cycle through an RC filter.</figcaption></figure></div>
+<ul><li><strong>Several frequencies:</strong> each frequency is calculated on its own (superposition) and added up. The amplitude and phase at each frequency come after ~.</li><li><strong>Square wave (PWM):</strong> is calculated as an average and a fundamental, so you can see how much of the signal is left after, for example, an RC filter.</li><li><strong>Square wave set to 0 V:</strong> is a low-side output (LSO), which is open during the duty cycle and pulled to ground for the rest of the period.</li></ul>
+<h2 id="oscilloscope">Oscilloscope<a class="anchor" href="#oscilloscope" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Choose <strong>Oscilloscope</strong> in the <strong>Tools</strong> menu. It’s put on the sheet.</li><li>Choose up to four channels in its properties among the sheet’s voltage nodes and currents.</li><li>Choose the number of periods, and whether a channel is AC-coupled.</li></ol>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/scope-sine-dark.svg"><img src="billeder/scope-sine.svg" alt="An oscilloscope with two sine curves, one lower and shifted." width="508" height="348" loading="lazy" decoding="async"></picture><figcaption>Sine: one channel is before the filter and the other after it.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/scope-pulses-dark.svg"><img src="billeder/scope-pulses.svg" alt="An oscilloscope with a square wave and a nearly flat curve." width="508" height="348" loading="lazy" decoding="async"></picture><figcaption>The square wave becomes a steady voltage with a little ripple.</figcaption></figure></div>
+<p>A marker shows where the signal is right now when it’s below 20 Hz.</p>
+<h2 id="pause-and-phase">Pause and phase<a class="anchor" href="#pause-and-phase" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Pause</strong> <kbd>.</kbd> in the <strong>Tools</strong> menu freezes signal generators, live clocks, and everything else that runs. While the sheet is paused, the generator’s angle (∠) is next to the menu. Click it to set the generator to 0°, 45°, 90°, 180°, 270°, or another angle.</p>
+<h2 id="diodes-and-alternating-voltage">Diodes and alternating voltage<a class="anchor" href="#diodes-and-alternating-voltage" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>With diodes in the circuit, the signal is followed moment by moment over a period, so a diode only conducts one way. A slow generator makes an LED blink in time with the signal; with faster signals it shines steadily at its average brightness. A capacitor smooths, so a rectifier is shown as it is once it has settled.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="calculation.html"><span>Previous</span>The calculation</a><a class="next" rel="next" href="curves.html"><span>Next</span>Diodes, transistors, and curves</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#the-signal-generator">The signal generator</a></li><li class="level2"><a href="#oscilloscope">Oscilloscope</a></li><li class="level2"><a href="#pause-and-phase">Pause and phase</a></li><li class="level2"><a href="#diodes-and-alternating-voltage">Diodes and alternating voltage</a></li></ul></nav>
+</div>
+</body>
+</html>

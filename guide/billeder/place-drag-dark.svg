@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#282624" d="M0 0H440V220H0z"/>
+<path fill="#000000" fill-opacity="0.43" fill-rule="evenodd" d="M0 0H440V220H0zM-220 -200H1780V1800H-220z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-220 -200H1780V1800H-220z"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.36" stroke-width="1.5" stroke-dasharray="1.5 18.5" d="M-0.75 20H160.75M199.25 20H360.75M399.25 20H440.75M-0.75 40H160.75M199.25 40H360.75M399.25 40H440.75M-0.75 60H160.75M199.25 60H360.75M399.25 60H440.75M-0.75 80H160.75M199.25 80H360.75M399.25 80H440.75M-0.75 100H160.75M199.25 100H360.75M399.25 100H440.75M-0.75 120H160.75M199.25 120H360.75M399.25 120H440.75M-0.75 140H160.75M199.25 140H360.75M399.25 140H440.75M-0.75 160H160.75M199.25 160H360.75M399.25 160H440.75M-0.75 180H160.75M199.25 180H360.75M399.25 180H440.75M-0.75 220H160.75M199.25 220H360.75M399.25 220H440.75"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 17.5" d="M-1.25 0H441.25M-1.25 200H441.25"/>
+<path fill="none" stroke="#ece8e1" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="2.5 197.5" d="M178.75 20H381.25M178.75 40H381.25M178.75 60H381.25M178.75 80H381.25M178.75 100H381.25M178.75 120H381.25M178.75 140H381.25M178.75 160H381.25M178.75 180H381.25M178.75 220H381.25"/>
+<path fill="none" stroke="#e58f88" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M220 180L220 160M220 120L220 100"/>
+<path fill="none" stroke="#e58f88" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M200 140A20 20 0 1 1 240 140A20 20 0 1 1 200 140z"/>
+<path fill="none" stroke="#e58f88" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M214.4 130.4L225.6 130.4M220 124.8L220 136M214.4 149.6L225.6 149.6"/>
+<path fill="none" stroke="#b5afa6" stroke-width="0.75" stroke-linejoin="round" d="M140 60L300 60M220 -20L220 140"/>
+</svg>

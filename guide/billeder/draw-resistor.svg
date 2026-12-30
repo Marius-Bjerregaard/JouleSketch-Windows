@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#f4f3ef" d="M0 0H120V80H0z"/>
+<path fill="#000000" fill-opacity="0.12" fill-rule="evenodd" d="M0 0H120V80H0zM-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="1.5 18.5" d="M19.25 20H120.75M19.25 40H120.75M19.25 60H120.75M19.25 80H120.75"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" d="M-1.25 20H1.25M-1.25 40H1.25M-1.25 60H1.25M-1.25 80H1.25"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 17.5" d="M-1.25 0H121.25"/>
+<path fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 40L36 40L40 28L48 52L56 28L64 52L72 28L80 52L84 40L100 40"/>
+</svg>

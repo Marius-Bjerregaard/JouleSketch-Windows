@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 162" width="414" height="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#f4f3ef" d="M0 0H414V162H0z"/>
+<path fill="#000000" fill-opacity="0.12" fill-rule="evenodd" d="M0 0H414V162H0zM-81 -162H1719V1638H-81z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-81 -162H1719V1638H-81z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="1.5 16.5" d="M8.25 0H81.75M116.25 0H261.75M296.25 0H405.75M8.25 36H81.75M116.25 36H261.75M296.25 36H405.75M8.25 54H81.75M116.25 54H261.75M296.25 54H405.75M8.25 72H81.75M116.25 72H261.75M296.25 72H405.75M8.25 90H81.75M116.25 90H261.75M296.25 90H405.75M8.25 108H81.75M116.25 108H261.75M296.25 108H405.75M8.25 126H81.75M116.25 126H261.75M296.25 126H405.75M8.25 144H81.75M116.25 144H261.75M296.25 144H405.75M8.25 162H81.75M116.25 162H261.75M296.25 162H405.75"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 15.5" d="M7.75 18H406.25"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 177.5" d="M97.75 0H280.25M97.75 36H280.25M97.75 54H280.25M97.75 72H280.25M97.75 90H280.25M97.75 108H280.25M97.75 126H280.25M97.75 144H280.25M97.75 162H280.25"/>
+<path fill="#9e1a1f" fill-opacity="0.04" d="M81 36L153 36L153 108L81 108z"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M81 36L153 36L153 108L81 108z"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round" d="M81 65.7L89.1 72L81 78.3"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M63 54L81 54M63 72L81 72M153 54L171 54M153 90L171 90"/>
+<text xml:space="preserve" x="85.5" y="57.83"><tspan fill="#292929" font-size="10.8" font-weight="600">D</tspan></text>
+<text xml:space="preserve" x="148.5" y="57.83" text-anchor="end"><tspan fill="#292929" font-size="10.8" font-weight="600">Q</tspan></text>
+<text xml:space="preserve" x="148.5" y="93.83" text-anchor="end"><tspan fill="#292929" font-size="10.8" font-weight="600" text-decoration="overline">Q</tspan></text>
+<text xml:space="preserve" x="81" y="122.5"><tspan fill="#292929" font-size="12.42" font-weight="600">FF2</tspan></text>
+<path fill="#9e1a1f" fill-opacity="0.04" d="M261 36L333 36L333 108L261 108z"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M261 36L333 36L333 108L261 108z"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round" d="M261 65.7L269.1 72L261 78.3"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M253.08 72A3.96 3.96 0 1 1 261 72A3.96 3.96 0 1 1 253.08 72z"/>
+<path fill="none" stroke="#9e1a1f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M243 54L261 54M243 72L253.08 72M333 54L351 54M333 90L351 90"/>
+<text xml:space="preserve" x="265.5" y="57.83"><tspan fill="#292929" font-size="10.8" font-weight="600">D</tspan></text>
+<text xml:space="preserve" x="328.5" y="57.83" text-anchor="end"><tspan fill="#292929" font-size="10.8" font-weight="600">Q</tspan></text>
+<text xml:space="preserve" x="328.5" y="93.83" text-anchor="end"><tspan fill="#292929" font-size="10.8" font-weight="600" text-decoration="overline">Q</tspan></text>
+<text xml:space="preserve" x="261" y="122.5"><tspan fill="#292929" font-size="12.42" font-weight="600">FF1</tspan></text>
+</svg>

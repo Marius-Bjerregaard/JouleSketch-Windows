@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 266" width="624" height="266" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#d23f3c" d="M35 228H61A6 6 0 0 1 67 234V256A6 6 0 0 1 61 262H35A6 6 0 0 1 29 256V234A6 6 0 0 1 35 228z"/>
+<path fill="#d23f3c" d="M123 228H149A6 6 0 0 1 155 234V256A6 6 0 0 1 149 262H123A6 6 0 0 1 117 256V234A6 6 0 0 1 123 228z"/>
+<path fill="#d23f3c" d="M211 228H237A6 6 0 0 1 243 234V256A6 6 0 0 1 237 262H211A6 6 0 0 1 205 256V234A6 6 0 0 1 211 228z"/>
+<path fill="#d23f3c" d="M299 228H325A6 6 0 0 1 331 234V256A6 6 0 0 1 325 262H299A6 6 0 0 1 293 256V234A6 6 0 0 1 299 228z"/>
+<path fill="#d23f3c" d="M387 228H413A6 6 0 0 1 419 234V256A6 6 0 0 1 413 262H387A6 6 0 0 1 381 256V234A6 6 0 0 1 387 228z"/>
+<path fill="#d23f3c" d="M475 228H501A6 6 0 0 1 507 234V256A6 6 0 0 1 501 262H475A6 6 0 0 1 469 256V234A6 6 0 0 1 475 228z"/>
+<path fill="#4d4944" d="M563 228H589A6 6 0 0 1 595 234V256A6 6 0 0 1 589 262H563A6 6 0 0 1 557 256V234A6 6 0 0 1 563 228z"/>
+<path fill="#d23f3c" d="M563 4H589A6 6 0 0 1 595 10V32A6 6 0 0 1 589 38H563A6 6 0 0 1 557 32V10A6 6 0 0 1 563 4z"/>
+<path fill="#d23f3c" d="M475 4H501A6 6 0 0 1 507 10V32A6 6 0 0 1 501 38H475A6 6 0 0 1 469 32V10A6 6 0 0 1 475 4z"/>
+<path fill="#d23f3c" d="M387 4H413A6 6 0 0 1 419 10V32A6 6 0 0 1 413 38H387A6 6 0 0 1 381 32V10A6 6 0 0 1 387 4z"/>
+<path fill="#d23f3c" d="M299 4H325A6 6 0 0 1 331 10V32A6 6 0 0 1 325 38H299A6 6 0 0 1 293 32V10A6 6 0 0 1 299 4z"/>
+<path fill="#d23f3c" d="M211 4H237A6 6 0 0 1 243 10V32A6 6 0 0 1 237 38H211A6 6 0 0 1 205 32V10A6 6 0 0 1 211 4z"/>
+<path fill="#d23f3c" d="M123 4H149A6 6 0 0 1 155 10V32A6 6 0 0 1 149 38H123A6 6 0 0 1 117 32V10A6 6 0 0 1 123 4z"/>
+<path fill="#4d4944" d="M35 4H61A6 6 0 0 1 67 10V32A6 6 0 0 1 61 38H35A6 6 0 0 1 29 32V10A6 6 0 0 1 35 4z"/>
+<path fill="#ece8e1" d="M602 38L604.82 38.22L607.56 38.88L610.17 39.96L612.58 41.44L614.73 43.27L616.56 45.42L618.04 47.83L619.12 50.44L619.78 53.18L620 56L620 210L619.78 212.82L619.12 215.56L618.04 218.17L616.56 220.58L614.73 222.73L612.58 224.56L610.17 226.04L607.56 227.12L604.82 227.78L602 228L22 228L19.18 227.78L16.44 227.12L13.83 226.04L11.42 224.56L9.27 222.73L7.44 220.58L5.96 218.17L4.88 215.56L4.22 212.82L4 210L4 153L10.18 152.02L15.76 149.18L20.18 144.76L23.02 139.18L24 133L23.02 126.82L20.18 121.24L15.76 116.82L10.18 113.98L4 113L4 56L4.22 53.18L4.88 50.44L5.96 47.83L7.44 45.42L9.27 43.27L11.42 41.44L13.83 39.96L16.44 38.88L19.18 38.22L22 38z"/>
+<path fill="#171615" fill-opacity="0.7" d="M16.5 186A4.5 4.5 0 1 1 25.5 186A4.5 4.5 0 1 1 16.5 186z"/>
+<text xml:space="preserve" x="48" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">1</tspan></text>
+<text xml:space="preserve" x="48" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">1CLR</tspan></text>
+<text xml:space="preserve" x="136" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">2</tspan></text>
+<text xml:space="preserve" x="136" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">1D</tspan></text>
+<text xml:space="preserve" x="224" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">3</tspan></text>
+<text xml:space="preserve" x="224" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">1CLK</tspan></text>
+<text xml:space="preserve" x="312" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">4</tspan></text>
+<text xml:space="preserve" x="312" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">1PRE</tspan></text>
+<text xml:space="preserve" x="400" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">5</tspan></text>
+<text xml:space="preserve" x="400" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">1Q</tspan></text>
+<text xml:space="preserve" x="488" y="251.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">6</tspan></text>
+<text xml:space="preserve" x="488" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">1Q</tspan></text>
+<text xml:space="preserve" x="576" y="251.75" text-anchor="middle"><tspan fill="#ece8e1" font-size="19" font-weight="700">7</tspan></text>
+<text xml:space="preserve" x="576" y="216.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">GND</tspan></text>
+<text xml:space="preserve" x="576" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">8</tspan></text>
+<text xml:space="preserve" x="576" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">2Q</tspan></text>
+<text xml:space="preserve" x="488" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">9</tspan></text>
+<text xml:space="preserve" x="488" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">2Q</tspan></text>
+<text xml:space="preserve" x="400" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">10</tspan></text>
+<text xml:space="preserve" x="400" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">2PRE</tspan></text>
+<text xml:space="preserve" x="312" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">11</tspan></text>
+<text xml:space="preserve" x="312" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">2CLK</tspan></text>
+<text xml:space="preserve" x="224" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">12</tspan></text>
+<text xml:space="preserve" x="224" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">2D</tspan></text>
+<text xml:space="preserve" x="136" y="27.75" text-anchor="middle"><tspan fill="#ffffff" font-size="19" font-weight="700">13</tspan></text>
+<text xml:space="preserve" x="136" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600" text-decoration="overline">2CLR</tspan></text>
+<text xml:space="preserve" x="48" y="27.75" text-anchor="middle"><tspan fill="#ece8e1" font-size="19" font-weight="700">14</tspan></text>
+<text xml:space="preserve" x="48" y="62.04" text-anchor="middle"><tspan fill="#171615" font-size="17" font-weight="600">VCC</tspan></text>
+<text xml:space="preserve" x="312" y="146.49" text-anchor="middle"><tspan fill="#171615" font-size="38" font-weight="700">74HC74</tspan></text>
+</svg>

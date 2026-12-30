@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+<path fill="#f4f3ef" d="M0 0H440V240H0z"/>
+<path fill="#000000" fill-opacity="0.12" fill-rule="evenodd" d="M0 0H440V240H0zM-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-200 -200H1800V1800H-200z"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="1.5 18.5" d="M19.25 20H180.75M219.25 20H380.75M419.25 20H440.75M19.25 40H180.75M219.25 40H380.75M419.25 40H440.75M19.25 60H180.75M219.25 60H380.75M419.25 60H440.75M19.25 80H180.75M219.25 80H380.75M419.25 80H440.75M19.25 100H180.75M219.25 100H380.75M419.25 100H440.75M19.25 120H180.75M219.25 120H380.75M419.25 120H440.75M19.25 140H180.75M219.25 140H380.75M419.25 140H440.75M19.25 160H180.75M219.25 160H380.75M419.25 160H440.75M19.25 180H180.75M219.25 180H380.75M419.25 180H440.75M19.25 220H180.75M219.25 220H380.75M419.25 220H440.75M19.25 240H180.75M219.25 240H380.75M419.25 240H440.75"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 17.5" d="M-1.25 0H441.25M-1.25 200H441.25"/>
+<path fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="2.5" stroke-dasharray="2.5 197.5" d="M-1.25 20H401.25M-1.25 40H401.25M-1.25 60H401.25M-1.25 80H401.25M-1.25 100H401.25M-1.25 120H401.25M-1.25 140H401.25M-1.25 160H401.25M-1.25 180H401.25M-1.25 220H401.25M-1.25 240H401.25"/>
+<path fill="none" stroke="#007a3d" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60 40H380V200H60z"/>
+<path fill="none" stroke="#595959" stroke-width="0.75" stroke-linejoin="round" d="M300 200L460 200M380 120L380 280"/>
+</svg>

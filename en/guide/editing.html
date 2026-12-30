@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Select, move, and edit – JouleSketch</title>
+<meta name="description" content="Use Select {key:select} to work with what’s already drawn.">
+<link rel="alternate" hreflang="da" href="../../guide/editing.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/editing.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details open><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html" aria-current="page">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Get Started</p>
+<h1>Select, move, and edit</h1>
+<p class="lead">Use <strong>Select</strong> <kbd>S</kbd> to work with what’s already drawn.</p>
+<h2 id="select">Select<a class="anchor" href="#select" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>Click an element to select it.</li><li>Drag on an empty place to select everything in an area.</li><li><kbd>⌘</kbd>-click adds to or removes from the selection.</li><li><kbd>⌘A</kbd> selects everything on the sheet.</li><li><kbd>U</kbd> selects the entire wire when a piece of it is selected. On iPad and iPhone it’s the <strong>Entire Wire</strong> button.</li></ul>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/select-one-dark.svg"><img src="billeder/select-one.svg" alt="The voltage divider with R2 selected." width="400" height="300" loading="lazy" decoding="async"></picture><figcaption>A click selects R2: thicker lines and a red glow.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/select-area-dark.svg"><img src="billeder/select-area.svg" alt="A dashed area lies around both resistors." width="400" height="300" loading="lazy" decoding="async"></picture><figcaption>Drag on an empty spot to select everything in the area.</figcaption></figure></div>
+<h2 id="move-and-rotate">Move and rotate<a class="anchor" href="#move-and-rotate" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Drag the selection to move it. The rest of the circuit follows, so the connections hold. <kbd>R</kbd> rotates it and reverses a current arrow or a mesh current.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/move-dark.svg"><img src="billeder/move.svg" alt="R1 is further right and still connected." width="480" height="300" loading="lazy" decoding="async"></picture><figcaption>R1 has been moved to the right, and the wires followed.</figcaption></figure>
+<p>If the symbol is connected, it turns 180° where it is. The wires stay, and + and − change places.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/turned-dark.svg"><img src="billeder/turned.svg" alt="The source is selected, and VA shows −8.25 V." width="400" height="300" loading="lazy" decoding="async"></picture><figcaption>S1 has been turned: + and − have swapped places, so VA has become negative.</figcaption></figure>
+<h2 id="copy-delete-and-undo">Copy, delete, and undo<a class="anchor" href="#copy-delete-and-undo" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Mac and keyboard</th><th scope="col">iPad and iPhone</th><th scope="col">What happens</th></tr></thead><tbody><tr><td><kbd>⌘C</kbd> <kbd>⌘V</kbd></td><td><strong>Copy</strong> and <strong>Paste</strong> at the top of the sheet</td><td>Copies, and pastes at the pointer</td></tr><tr><td><kbd>⌘X</kbd></td><td></td><td>Cuts: copies and deletes</td></tr><tr><td><kbd>⌫</kbd></td><td><strong>Delete</strong> at the top of the sheet</td><td>Deletes the selection</td></tr><tr><td><kbd>⌘Z</kbd></td><td>Tap with two fingers</td><td>Undoes</td></tr><tr><td><kbd>⇧⌘Z</kbd></td><td>Tap with three fingers</td><td>Redoes</td></tr><tr><td><kbd>Esc</kbd></td><td></td><td>Ends what you’re doing, or switches to Select</td></tr></tbody></table></div>
+<h2 id="edit-values">Edit values<a class="anchor" href="#edit-values" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Double-click or right-click a symbol. On iPad and iPhone you double-tap or hold it. If <strong>Properties</strong> is open beside the sheet, it always shows and edits the selection. See <a href="values.html">Values and names</a>.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="palette.html"><span>Previous</span>The tool palette</a><a class="next" rel="next" href="components.html"><span>Next</span>Components</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#select">Select</a></li><li class="level2"><a href="#move-and-rotate">Move and rotate</a></li><li class="level2"><a href="#copy-delete-and-undo">Copy, delete, and undo</a></li><li class="level2"><a href="#edit-values">Edit values</a></li></ul></nav>
+</div>
+</body>
+</html>

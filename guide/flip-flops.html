@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flip-flops, clock og flag – JouleSketch</title>
+<meta name="description" content="Byg kredsløb, der husker: tællere, registre og tilstandsmaskiner.">
+<link rel="alternate" hreflang="en" href="../en/guide/flip-flops.html">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Indhold</button>
+<a class="name" href="../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Søg i guiden" aria-label="Søg i guiden" autocomplete="off" spellcheck="false" data-none="Ingen sider passer til" data-hits="resultater"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privatliv</a><a href="../en/guide/flip-flops.html" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="Guidens sider">
+<details><summary>Kom i gang</summary><ul><li><a href="index.html">Velkommen til JouleSketch</a></li><li><a href="quick-start.html">Kom i gang på 5 minutter</a></li><li><a href="start-page.html">Vælg et ark</a></li><li><a href="sheet.html">Arket og visningen</a></li><li><a href="touch.html">Touch og Apple Pencil</a></li><li><a href="palette.html">Værktøjspaletten</a></li><li><a href="editing.html">Markér, flyt og redigér</a></li></ul></details>
+<details><summary>Analoge kredsløb</summary><ul><li><a href="components.html">Komponenter</a></li><li><a href="wires.html">Ledninger</a></li><li><a href="values.html">Værdier og navne</a></li><li><a href="ground.html">Stel (0 V)</a></li><li><a href="measuring.html">Mål og beregn</a></li><li><a href="calculation.html">Beregningen</a></li><li><a href="signals.html">Signaler og oscilloskop</a></li><li><a href="curves.html">Dioder, transistorer og kurver</a></li><li><a href="walkthrough.html">Gennemgang og Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details open><summary>Digitale kredsløb</summary><ul><li><a href="digital.html">Gates, indgange og udgange</a></li><li><a href="truth-table.html">Sandhedstabel og Karnaugh-kort</a></li><li><a href="flip-flops.html" aria-current="page">Flip-flops, clock og flag</a></li><li><a href="states.html">Tidsdiagram og tilstande</a></li><li><a href="calculator.html">Lommeregneren</a></li><li><a href="flip-flop-calculator.html">Flip-flop-lommeregneren</a></li><li><a href="study-tables.html">Dine egne tabeller og diagrammer</a></li><li><a href="logic-sheet.html">Logikark</a></li></ul></details>
+<details><summary>Tegn og genkend</summary><ul><li><a href="drawing.html">Fri tegning</a></li><li><a href="recognize.html">Genkend en tegning</a></li><li><a href="ai.html">Brug din egen AI</a></li></ul></details>
+<details><summary>Komponenter og biblioteker</summary><ul><li><a href="library.html">Biblioteket</a></li><li><a href="blocks.html">Byg dine egne blokke</a></li><li><a href="own-components.html">Lav en komponent med AI</a></li><li><a href="mixed.html">Digitalt kredsløb på et analogt ark</a></li></ul></details>
+<details><summary>Tekst og rapporter</summary><ul><li><a href="text.html">Tekstfelter, tabeller og udregninger</a></li><li><a href="groups.html">Grupper</a></li><li><a href="report.html">Rapporter og PDF</a></li></ul></details>
+<details><summary>Filer og indstillinger</summary><ul><li><a href="files.html">Filer og ark</a></li><li><a href="settings.html">Indstillinger</a></li></ul></details>
+<details><summary>Hjælp</summary><ul><li><a href="shortcuts.html">Genvejstaster</a></li><li><a href="troubleshooting.html">Tips og fejlfinding</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Digitale kredsløb</p>
+<h1>Flip-flops, clock og flag</h1>
+<p class="lead">Byg kredsløb, der husker: tællere, registre og tilstandsmaskiner.</p>
+<h2 id="saet-en-flip-flop-op">Sæt en flip-flop op<a class="anchor" href="#saet-en-flip-flop-op" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Åbn <strong>Bibliotek</strong>, og vælg en flip-flop under <strong>Flip-flops og latches</strong>. De enkle er mærket <strong>Generisk</strong>.</li><li>Sæt en <strong>Clock</strong> <kbd>C</kbd> på arket, og forbind den til flip-floppens clock-ben.</li><li>Sæt et <strong>Flag</strong> <kbd>Q</kbd> på hver Q (Q0, Q1 …). Flagene fortæller programmet, hvad der er tilstanden.</li><li>Klik på clocken med <strong>Vælg</strong>, eller tryk <kbd>+</kbd>, for at give ét clock-trin.</li></ol>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/counter-dark.svg"><img src="billeder/counter.svg" alt="To D-flip-flops med gates foran og flagene Q0 og Q1." width="804" height="504" loading="lazy" decoding="async"></picture><figcaption>En tæller: to flip-flops, en clock og et flag på hver Q.</figcaption></figure>
+<h2 id="typerne">Typerne<a class="anchor" href="#typerne" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>En synkron flip-flop skifter kun, når clocken går fra 0 til 1.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/flip-flops-dark.svg"><img src="billeder/flip-flops.svg" alt="Fire kasser med hver sine ben. Trekanten er clocken." width="720" height="162" loading="lazy" decoding="async"></picture><figcaption>D, JK, T og SR.</figcaption></figure>
+<div class="table"><table><thead><tr><th scope="col">Type</th><th scope="col">Hvad der sker på flanken</th></tr></thead><tbody><tr><td><strong>D</strong></td><td>Q bliver D</td></tr><tr><td><strong>T</strong></td><td>Q skifter, når T er 1</td></tr><tr><td><strong>JK</strong></td><td>00 holder, 01 nulstiller, 10 sætter, 11 skifter</td></tr><tr><td><strong>SR</strong></td><td>S sætter, R nulstiller; begge må ikke være 1</td></tr></tbody></table></div>
+<ul><li><strong>Faldende flanke:</strong> sæt en cirkel på CLK med <strong>Invertér</strong> <kbd>I</kbd>.</li><li><strong>Asynkrone</strong> flip-flops (D, JK og SR) har en G-indgang i stedet for clocken. De følger indgangene, så længe G er 1, og holder, når G er 0.</li><li><strong>PRE og CLR</strong> på fx en 74HC74 virker med det samme, uanset clocken.</li><li><strong>Q starter som</strong> i egenskaberne vælger, om Q begynder som 0 eller 1.</li></ul>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/falling-edge-dark.svg"><img src="billeder/falling-edge.svg" alt="To D-flip-flops. Den højre har en lille cirkel ved clocken." width="414" height="162" loading="lazy" decoding="async"></picture><figcaption>Til venstre stigende flanke, til højre faldende.</figcaption></figure>
+<h2 id="lad-clocken-koere-selv">Lad clocken køre selv<a class="anchor" href="#lad-clocken-koere-selv" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Slå <strong>Live</strong> til i clockens egenskaber, og vælg en frekvens. <strong>Pause</strong> <kbd>.</kbd> i menuen <strong>Værktøj</strong> stopper alle live-clocks. Clocks med samme navn er det samme signal.</p>
+<h2 id="flag">Flag<a class="anchor" href="#flag" aria-hidden="true" tabindex="-1">#</a></h2>
+<ul><li>Et flag, der hedder Q1´ ved siden af Q1, er altid det modsatte.</li><li>Et flag med samme navn som en indgang læser bare indgangen.</li><li>Ingen af de to tæller med i tilstanden, så tabellerne kun har de rigtige tilstandsbit.</li></ul>
+<aside class="tip"><strong>Tip</strong><p>Se nu <a href="states.html">Tidsdiagram og tilstande</a> for at læse, hvad kredsløbet gør.</p></aside>
+<nav class="turn" aria-label="Forrige / næste"><a class="previous" rel="prev" href="truth-table.html"><span>Forrige</span>Sandhedstabel og Karnaugh-kort</a><a class="next" rel="next" href="states.html"><span>Næste</span>Tidsdiagram og tilstande</a></nav>
+<footer>Mangler der noget, eller er noget forkert? <a href="../support.html">Skriv til supporten</a>.</footer>
+</main>
+<nav class="toc" aria-label="På denne side"><h2>På denne side</h2><ul><li class="level2"><a href="#saet-en-flip-flop-op">Sæt en flip-flop op</a></li><li class="level2"><a href="#typerne">Typerne</a></li><li class="level2"><a href="#lad-clocken-koere-selv">Lad clocken køre selv</a></li><li class="level2"><a href="#flag">Flag</a></li></ul></nav>
+</div>
+</body>
+</html>

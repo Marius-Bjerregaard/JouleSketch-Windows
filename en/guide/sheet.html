@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The sheet and the view – JouleSketch</title>
+<meta name="description" content="Everything is drawn on a sheet with grid dots, and everything snaps to the grid, so connections meet exactly.">
+<link rel="alternate" hreflang="da" href="../../guide/sheet.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/sheet.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details open><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html" aria-current="page">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Get Started</p>
+<h1>The sheet and the view</h1>
+<p class="lead">Everything is drawn on a sheet with grid dots, and everything snaps to the grid, so connections meet exactly.</p>
+<h2 id="move-and-zoom">Move and zoom<a class="anchor" href="#move-and-zoom" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table"><table><thead><tr><th scope="col">Mac</th><th scope="col">iPad and iPhone</th><th scope="col">What happens</th></tr></thead><tbody><tr><td>Two fingers on the trackpad</td><td>Drag with two fingers</td><td>Moves the view</td></tr><tr><td>Right-drag</td><td></td><td>Moves the view</td></tr><tr><td>Pinch on the trackpad</td><td>Pinch with two fingers</td><td>Zooms</td></tr><tr><td><kbd>⌘+</kbd> <kbd>⌘−</kbd></td><td>⋯ View</td><td>Zooms in and out</td></tr><tr><td><kbd>⌘0</kbd></td><td>⋯ View</td><td>Resets the view</td></tr></tbody></table></div>
+<div class="pictures"><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/zoom-out-dark.svg"><img src="billeder/zoom-out.svg" alt="The circuit is small on a large sheet." width="504" height="286" loading="lazy" decoding="async"></picture><figcaption>Zoomed out: the whole circuit and the space around it.</figcaption></figure><figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/zoom-in-dark.svg"><img src="billeder/zoom-in.svg" alt="The two resistors fill most of the picture." width="560" height="294" loading="lazy" decoding="async"></picture><figcaption>Zoomed in on R2 and R3.</figcaption></figure></div>
+<p>On iPad and iPhone the view only zooms once your fingers have clearly moved apart or together. That way it doesn’t zoom just because they slip a little.</p>
+<h2 id="the-sheet-s-size">The sheet’s size<a class="anchor" href="#the-sheet-s-size" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Every sheet saves its own size in the file, so a drawing never falls off the sheet.</p>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="billeder/page-edge-dark.svg"><img src="billeder/page-edge.svg" alt="A circuit near the bottom right corner of the sheet." width="408" height="340" loading="lazy" decoding="async"></picture><figcaption>The edge of the sheet. The gray is outside it.</figcaption></figure>
+<ol><li>Choose <strong>Sheet Size…</strong> in the ⋯ menu.</li><li>Enter the size in grid points, or choose <strong>Fit to Drawing</strong>, which makes the sheet just large enough.</li></ol>
+<p>The size of new sheets is chosen in <a href="settings.html">Settings</a>. There you also choose the background and whether the grid dots are shown.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="start-page.html"><span>Previous</span>Choose a sheet</a><a class="next" rel="next" href="touch.html"><span>Next</span>Touch and Apple Pencil</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#move-and-zoom">Move and zoom</a></li><li class="level2"><a href="#the-sheet-s-size">The sheet’s size</a></li></ul></nav>
+</div>
+</body>
+</html>

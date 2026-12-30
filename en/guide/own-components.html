@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a component with AI – JouleSketch</title>
+<meta name="description" content="If a component is missing from the library, your own AI can write it, and the app checks the result.">
+<link rel="alternate" hreflang="da" href="../../guide/own-components.html">
+<link rel="stylesheet" href="../../guide/guide.css">
+<script src="../../guide/guide.js" defer></script>
+<script src="search-index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="top">
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Contents</button>
+<a class="name" href="../../index.html">JouleSketch</a><a class="guide" href="index.html">Guide</a>
+<form class="search" role="search"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off" spellcheck="false" data-none="No pages match" data-hits="results"><div class="results" hidden></div><p class="status" role="status"></p></form>
+<nav class="links"><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../../guide/own-components.html" lang="da" hreflang="da">Dansk</a></nav>
+</header>
+<div class="layout">
+<nav class="navigation" id="navigation" aria-label="The guide’s pages">
+<details><summary>Get Started</summary><ul><li><a href="index.html">Welcome to JouleSketch</a></li><li><a href="quick-start.html">Get started in 5 minutes</a></li><li><a href="start-page.html">Choose a sheet</a></li><li><a href="sheet.html">The sheet and the view</a></li><li><a href="touch.html">Touch and Apple Pencil</a></li><li><a href="palette.html">The tool palette</a></li><li><a href="editing.html">Select, move, and edit</a></li></ul></details>
+<details><summary>Analog Circuits</summary><ul><li><a href="components.html">Components</a></li><li><a href="wires.html">Wires</a></li><li><a href="values.html">Values and names</a></li><li><a href="ground.html">Ground (0 V)</a></li><li><a href="measuring.html">Measure and calculate</a></li><li><a href="calculation.html">The calculation</a></li><li><a href="signals.html">Signals and oscilloscope</a></li><li><a href="curves.html">Diodes, transistors, and curves</a></li><li><a href="walkthrough.html">Walkthrough and Maple</a></li><li><a href="study-mode.html">Study mode</a></li></ul></details>
+<details><summary>Digital Circuits</summary><ul><li><a href="digital.html">Gates, inputs, and outputs</a></li><li><a href="truth-table.html">Truth table and Karnaugh map</a></li><li><a href="flip-flops.html">Flip-flops, clock, and flags</a></li><li><a href="states.html">Timing diagram and states</a></li><li><a href="calculator.html">The calculator</a></li><li><a href="flip-flop-calculator.html">The flip-flop calculator</a></li><li><a href="study-tables.html">Your own tables and diagrams</a></li><li><a href="logic-sheet.html">Logic sheet</a></li></ul></details>
+<details><summary>Draw and Recognize</summary><ul><li><a href="drawing.html">Free drawing</a></li><li><a href="recognize.html">Recognize a drawing</a></li><li><a href="ai.html">Use your own AI</a></li></ul></details>
+<details open><summary>Components and Libraries</summary><ul><li><a href="library.html">The library</a></li><li><a href="blocks.html">Build your own blocks</a></li><li><a href="own-components.html" aria-current="page">Make a component with AI</a></li><li><a href="mixed.html">A digital circuit on an analog sheet</a></li></ul></details>
+<details><summary>Text and Reports</summary><ul><li><a href="text.html">Text boxes, tables, and calculations</a></li><li><a href="groups.html">Groups</a></li><li><a href="report.html">Reports and PDF</a></li></ul></details>
+<details><summary>Files and Settings</summary><ul><li><a href="files.html">Files and sheets</a></li><li><a href="settings.html">Settings</a></li></ul></details>
+<details><summary>Help</summary><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li><li><a href="troubleshooting.html">Tips and troubleshooting</a></li></ul></details>
+</nav>
+<main id="content">
+<p class="group">Components and Libraries</p>
+<h1>Make a component with AI</h1>
+<p class="lead">If a component is missing from the library, your own AI can write it, and the app checks the result.</p>
+<h2 id="have-the-file-made">Have the file made<a class="anchor" href="#have-the-file-made" aria-hidden="true" tabindex="-1">#</a></h2>
+<ol><li>Open <strong>Library</strong>, and choose <strong>Get Your AI to Make One</strong> at the bottom left.</li><li>Write what you want, for example an LM317 voltage regulator or a 74HC165 with its real pin numbers.</li><li>Click <strong>Copy Prompt</strong>, and give it to ChatGPT, Claude, or another AI.</li><li>Copy its answer, and paste it under <strong>Paste the Answer</strong>.</li></ol>
+<figure class="screenshot"><a href="billeder/ai-prompt.png"><img src="billeder/ai-prompt.png" alt="The page Get Your AI to Make One with the text LM317 voltage regulator." width="800" height="556" loading="lazy" decoding="async"></a><figcaption>Write what you need, and copy the prompt.</figcaption></figure>
+<p>The component is checked and put in the library it belongs to. Your AI writes in the file whether it’s analog or digital.</p>
+<h2 id="when-something-is-wrong">When something is wrong<a class="anchor" href="#when-something-is-wrong" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Copy the Error for Your AI</strong> copies what has to be put right. Give it to your AI, and paste the new answer.</p>
+<aside class="warning"><strong>Careful</strong><p>The app checks that the component can be used, not that it matches the data sheet. Compare the pin numbers and values with the data sheet yourself.</p></aside>
+<figure class="drawing"><picture><source media="(prefers-color-scheme: dark)" srcset="../../guide/billeder/pinout-lm358-dark.svg"><img src="../../guide/billeder/pinout-lm358.svg" alt="The LM358 seen from above with eight pins." width="360" height="326" loading="lazy" decoding="async"></picture><figcaption>Compare the pin numbers in Pinout with the datasheet.</figcaption></figure>
+<h2 id="write-it-by-hand">Write it by hand<a class="anchor" href="#write-it-by-hand" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>A component is a JSON file. Export one of the standard components under <strong>⋯</strong> in the library to see how it’s built, and bring in your own with <strong>Import…</strong>.</p>
+<nav class="turn" aria-label="Previous / next"><a class="previous" rel="prev" href="blocks.html"><span>Previous</span>Build your own blocks</a><a class="next" rel="next" href="mixed.html"><span>Next</span>A digital circuit on an analog sheet</a></nav>
+<footer>Is something missing or wrong? <a href="../support.html">Write to support</a>.</footer>
+</main>
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level2"><a href="#have-the-file-made">Have the file made</a></li><li class="level2"><a href="#when-something-is-wrong">When something is wrong</a></li><li class="level2"><a href="#write-it-by-hand">Write it by hand</a></li></ul></nav>
+</div>
+</body>
+</html>

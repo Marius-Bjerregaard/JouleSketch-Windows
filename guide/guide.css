@@ -1,12 +1,12 @@
 /* The guide. Made from tools/guide/guide.css: change it there. */
 :root {
   color-scheme: light dark;
-  --accent: #e8590c; --link: #b0410a;
-  --ink: #1d1b19; --quiet: #635d56; --page: #fff; --side: #f6f5f1; --line: #dfdbd3; --raised: #fbfaf7; --mark: #fdeadd;
+  --accent: #b3262c; --link: #9e1a1f;
+  --ink: #1d1b19; --quiet: #635d56; --page: #fff; --side: #f6f5f1; --line: #dfdbd3; --raised: #fbfaf7; --mark: #fbe6e5;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --link: #ff9d63; --ink: #ece8e2; --quiet: #aaa298; --page: #171615; --side: #1c1a19; --line: #3b3733; --raised: #201e1d; --mark: #3a2517; }
+  :root { --link: #ff949b; --ink: #ece8e2; --quiet: #aaa298; --page: #171615; --side: #1c1a19; --line: #3b3733; --raised: #201e1d; --mark: #3d2122; }
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karnaugh-kort: udfyld og få det korteste udtryk – JouleSketch</title>
+<meta name="description" content="Udfyld et Karnaugh-kort med 3 eller 4 variable lige her på siden. Grupperne og det korteste udtryk kommer med det samme, også med don’t care.">
+<meta name="apple-itunes-app" content="app-id=6816872067">
+<link rel="canonical" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/karnaugh-map.html">
+<link rel="alternate" hreflang="da" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/karnaugh-map.html">
+<link rel="alternate" hreflang="en" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<link rel="alternate" hreflang="x-default" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JouleSketch">
+<meta property="og:title" content="Karnaugh-kort: udfyld og få det korteste udtryk – JouleSketch">
+<meta property="og:description" content="Udfyld et Karnaugh-kort med 3 eller 4 variable lige her på siden. Grupperne og det korteste udtryk kommer med det samme, også med don’t care.">
+<meta property="og:url" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/karnaugh-map.html">
+<meta property="og:image" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/share-da.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Et håndtegnet kredsløb bliver til et rigtigt diagram i JouleSketch">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Gå til indholdet</a>
+<header class="bar"><a class="name" href="index.html"><img src="icon-64.png" alt="" width="32" height="32">JouleSketch</a><nav aria-label="Sider"><a href="guide/index.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privatliv</a><a href="en/karnaugh-map.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="content">
+<article class="text"><h1>Karnaugh-kort, du kan udfylde</h1>
+<p class="lead">Tryk på et felt for at skifte mellem 0, 1 og X. X er don’t care: det må være både 0 og 1.</p>
+<div class="map" hidden data-words="{&quot;not&quot;: &quot;ikke&quot;, &quot;and&quot;: &quot;og&quot;, &quot;or&quot;: &quot;eller&quot;, &quot;cells&quot;: &quot;felterne&quot;}">
+<fieldset><legend>Variable</legend><label><input type="radio" name="variables" value="3" checked> 3</label><label><input type="radio" name="variables" value="4"> 4</label></fieldset>
+<div class="grid"></div>
+<p class="result" aria-live="polite"></p>
+<ul class="groups"></ul>
+<button type="button" class="reset">Sæt alle til 0</button>
+</div>
+<noscript><p>Kortet kræver JavaScript.</p></noscript>
+<script src="karnaugh.js"></script>
+<h2>Sådan finder du grupperne</h2>
+<ol><li>Skriv funktionens ettaller ind i kortet. To felter ved siden af hinanden afviger kun i én variabel, og derfor er rækkefølgen 00, 01, 11, 10.</li><li>Tegn grupper på 1, 2, 4, 8 eller 16 felter rundt om ettallerne. Gør dem så store som muligt. De må overlappe og gå rundt om kanten.</li><li>Brug så få grupper som muligt, så alle ettaller er dækket.</li><li>Skriv hver gruppe op: behold de variable, der er ens i hele gruppen, og drop dem, der skifter.</li></ol>
+<h2>Et eksempel</h2>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="guide/billeder/tabel-karnaugh-dark.png"><img src="guide/billeder/tabel-karnaugh.png" alt="Et Karnaugh-kort med en gruppe på fire og en på to" width="248" height="154" loading="lazy" decoding="async"></picture><figcaption>Kortet for Y = <span class="over">C</span> + AB.</figcaption></figure>
+<p>De fire ettaller, hvor C er 0, ligger i den første og den sidste kolonne. De hænger sammen rundt om kanten, så A og B falder væk, og gruppen er <span class="over">C</span>. Ettallet i felt 7 kommer med i en gruppe på to sammen med felt 6, og den er AB.</p>
+<h2>Med don’t care</h2>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="guide/billeder/tabel-karnaugh-x-dark.png"><img src="guide/billeder/tabel-karnaugh-x.png" alt="Et kort med fire variable og seks X’er" width="248" height="234" loading="lazy" decoding="async"></picture><figcaption>Er cifferet 5 eller derover? Y = A + BD + BC.</figcaption></figure>
+<p>Et ciffer fra 0 til 9 fylder fire bit, men 10 til 15 kommer aldrig. De felter er X, og de må bruges til at gøre grupperne større.</p>
+<h2>I appen</h2>
+<p>JouleSketch laver kortet ud fra de gates, du tegner. Den kan også gå den anden vej: skriv en sandhedstabel, og få kredsløbet tegnet.</p>
+<p><a href="guide/truth-table.html">Sandhedstabel og Karnaugh-kort i guiden</a></p>
+<p><a class="get" href="https://apps.apple.com/app/id6816872067">Hent i App Store</a></p>
+</article>
+<section class="call"><h2>Mere om kredsløb</h2><ul class="topics"><li><a href="hand-drawn-circuits.html">Fra håndtegning til diagram</a><span>Sådan tegner du, så symbolerne bliver læst rigtigt</span></li><li><a href="circuit-solver.html">Løs et kredsløb trin for trin</a><span>Knudepunkter og masker på det samme kredsløb</span></li><li><a href="thevenin.html">Thevenin og Norton</a><span>Et helt kredsløb erstattet af én kilde og én modstand</span></li><li><a href="logic-gates.html">Logiske gates</a><span>De syv gates, og et kredsløb kun med NAND</span></li><li><a href="counters.html">Tællere med flip-flops</a><span>Fra talrække til kredsløb i fire trin</span></li></ul></section>
+</main>
+<footer class="foot"><p>JouleSketch er lavet i Danmark af Marius Bjerregaard. Til iPhone, iPad og Mac.</p><p><a href="support.html">Support</a> &nbsp; <a href="privacy.html">Privatliv</a> &nbsp; <a href="guide/index.html">Guide</a> &nbsp; <a href="https://github.com/Marius-Bjerregaard/joulesketch-components">Lav dine egne komponenter</a></p></footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karnaugh map solver with 3 and 4 variables – JouleSketch</title>
+<meta name="description" content="Fill in a Karnaugh map with 3 or 4 variables right on this page. The groups and the simplest sum of products appear at once, with don’t cares too.">
+<meta name="apple-itunes-app" content="app-id=6816872067">
+<link rel="canonical" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<link rel="alternate" hreflang="da" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/karnaugh-map.html">
+<link rel="alternate" hreflang="en" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<link rel="alternate" hreflang="x-default" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JouleSketch">
+<meta property="og:title" content="Karnaugh map solver with 3 and 4 variables – JouleSketch">
+<meta property="og:description" content="Fill in a Karnaugh map with 3 or 4 variables right on this page. The groups and the simplest sum of products appear at once, with don’t cares too.">
+<meta property="og:url" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/karnaugh-map.html">
+<meta property="og:image" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A circuit drawn by hand becomes a real schematic in JouleSketch">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="bar"><a class="name" href="index.html"><img src="../icon-64.png" alt="" width="32" height="32">JouleSketch</a><nav aria-label="Pages"><a href="guide/index.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="../karnaugh-map.html" lang="da" hreflang="da">Dansk</a></nav></header>
+<main id="content">
+<article class="text"><h1>A Karnaugh map you can fill in</h1>
+<p class="lead">Tap a square to switch between 0, 1, and X. X is a don’t care: it may be either 0 or 1.</p>
+<div class="map" hidden data-words="{&quot;not&quot;: &quot;not&quot;, &quot;and&quot;: &quot;and&quot;, &quot;or&quot;: &quot;or&quot;, &quot;cells&quot;: &quot;squares&quot;}">
+<fieldset><legend>Variables</legend><label><input type="radio" name="variables" value="3" checked> 3</label><label><input type="radio" name="variables" value="4"> 4</label></fieldset>
+<div class="grid"></div>
+<p class="result" aria-live="polite"></p>
+<ul class="groups"></ul>
+<button type="button" class="reset">Set all to 0</button>
+</div>
+<noscript><p>The map needs JavaScript.</p></noscript>
+<script src="../karnaugh.js"></script>
+<h2>How to find the groups</h2>
+<ol><li>Write the function’s ones in the map. Two squares beside each other differ in only one variable, which is why the order is 00, 01, 11, 10.</li><li>Draw groups of 1, 2, 4, 8, or 16 squares around the ones. Make them as large as you can. They may overlap and wrap around the edge.</li><li>Use as few groups as you can, so that all the ones are covered.</li><li>Write down each group: keep the variables that are the same in the whole group, and drop the ones that change.</li></ol>
+<h2>An example</h2>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../guide/billeder/tabel-karnaugh-dark.png"><img src="../guide/billeder/tabel-karnaugh.png" alt="A Karnaugh map with a group of four and a group of two" width="248" height="154" loading="lazy" decoding="async"></picture><figcaption>The map for Y = <span class="over">C</span> + AB.</figcaption></figure>
+<p>The four ones where C is 0 are in the first and the last column. They join around the edge, so A and B drop out, and the group is <span class="over">C</span>. The one in square 7 goes in a group of two with square 6, and that group is AB.</p>
+<h2>With don’t cares</h2>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../guide/billeder/tabel-karnaugh-x-dark.png"><img src="../guide/billeder/tabel-karnaugh-x.png" alt="A map with four variables and six Xs" width="248" height="234" loading="lazy" decoding="async"></picture><figcaption>Is the digit 5 or more? Y = A + BD + BC.</figcaption></figure>
+<p>A digit from 0 to 9 takes four bits, but 10 to 15 never come up. Those squares are X, and they may be used to make the groups larger.</p>
+<h2>In the app</h2>
+<p>JouleSketch makes the map from the gates you draw. It also goes the other way: type a truth table, and have the circuit drawn.</p>
+<p><a href="guide/truth-table.html">Truth table and Karnaugh map in the guide</a></p>
+<p><a class="get" href="https://apps.apple.com/app/id6816872067">Get it on the App Store</a></p>
+</article>
+<section class="call"><h2>More about circuits</h2><ul class="topics"><li><a href="hand-drawn-circuits.html">From hand drawing to schematic</a><span>How to draw so the symbols are read right</span></li><li><a href="circuit-solver.html">Solve a circuit step by step</a><span>Nodal and mesh analysis on the same circuit</span></li><li><a href="thevenin.html">Thevenin and Norton</a><span>A whole circuit replaced by one source and one resistor</span></li><li><a href="logic-gates.html">Logic gates</a><span>The seven gates, and a circuit with only NAND</span></li><li><a href="counters.html">Counters with flip-flops</a><span>From a sequence to a circuit in four steps</span></li></ul></section>
+</main>
+<footer class="foot"><p>JouleSketch is made in Denmark by Marius Bjerregaard. For iPhone, iPad, and Mac.</p><p><a href="support.html">Support</a> &nbsp; <a href="privacy.html">Privacy</a> &nbsp; <a href="guide/index.html">Guide</a> &nbsp; <a href="https://github.com/Marius-Bjerregaard/joulesketch-components">Make your own components</a></p></footer>
+</body>
+</html>

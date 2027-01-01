@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thevenin and Norton equivalent, worked example – JouleSketch</title>
+<meta name="description" content="Find the Thevenin voltage, the Thevenin resistance, and the Norton current of a circuit in three steps, and see which load gets the most power.">
+<meta name="apple-itunes-app" content="app-id=6816872067">
+<link rel="canonical" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/thevenin.html">
+<link rel="alternate" hreflang="da" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/thevenin.html">
+<link rel="alternate" hreflang="en" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/thevenin.html">
+<link rel="alternate" hreflang="x-default" href="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/thevenin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JouleSketch">
+<meta property="og:title" content="Thevenin and Norton equivalent, worked example – JouleSketch">
+<meta property="og:description" content="Find the Thevenin voltage, the Thevenin resistance, and the Norton current of a circuit in three steps, and see which load gets the most power.">
+<meta property="og:url" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/en/thevenin.html">
+<meta property="og:image" content="https://marius-bjerregaard.github.io/JouleSketch-Windows/share-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A circuit drawn by hand becomes a real schematic in JouleSketch">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../icon-180.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="bar"><a class="name" href="index.html"><img src="../icon-64.png" alt="" width="32" height="32">JouleSketch</a><nav aria-label="Pages"><a href="guide/index.html">Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="../thevenin.html" lang="da" hreflang="da">Dansk</a></nav></header>
+<main id="content">
+<article class="text"><h1>Thevenin and Norton in three steps</h1>
+<p class="lead">Seen from two points, a circuit of sources and resistors can be replaced by one voltage source in series with one resistor.</p>
+<figure><picture><source media="(prefers-color-scheme: dark)" srcset="../guide/billeder/equivalent-dark.svg"><img src="../guide/billeder/equivalent.svg" alt="A 12 V source, R1 of 3 kΩ, R2 of 6 kΩ, and an equivalent resistance of 2 kΩ across R2" width="560" height="320" loading="lazy" decoding="async"></picture><figcaption>The circuit seen from the two points across R2. The app calls the resistance R<sub>eq</sub>. On this page it’s <i>R</i><sub>t</sub>.</figcaption></figure>
+<h2>1. The voltage with no load</h2>
+<p>Leave the two points open. R1 and R2 are then a voltage divider:</p>
+<p class="math"><i>V</i><sub>oc</sub> = 12 V · 6 kΩ / (3 kΩ + 6 kΩ) = 8 V</p>
+<h2>2. The resistance</h2>
+<p>Replace the voltage source with a wire. Seen from the two points, R1 and R2 are now in parallel:</p>
+<p class="math"><i>R</i><sub>t</sub> = 3 kΩ · 6 kΩ / (3 kΩ + 6 kΩ) = 2 kΩ</p>
+<h2>3. The Norton current</h2>
+<p>Short the two points. R2 then makes no difference, and all the current flows through R1:</p>
+<p class="math"><i>I</i><sub>sc</sub> = 12 V / 3 kΩ = 4 mA</p>
+<p>Check: <i>V</i><sub>oc</sub> / <i>I</i><sub>sc</sub> = 8 V / 4 mA = 2 kΩ, the same as in step 2.</p>
+<h2>The load that gets the most power</h2>
+<p>It’s the one equal to <i>R</i><sub>t</sub>, here 2 kΩ:</p>
+<p class="math"><i>P</i> = <i>V</i><sub>oc</sub>² / (4 · <i>R</i><sub>t</sub>) = (8 V)² / 8 kΩ = 8 mW</p>
+<h2>In the app</h2>
+<p>Place <b>Req</b> between two points in JouleSketch, and open <b>Walkthrough</b>. You get all three steps with your own values.</p>
+<p><a href="guide/measuring.html">Measure and calculate in the guide</a></p>
+<p><a class="get" href="https://apps.apple.com/app/id6816872067">Get it on the App Store</a></p>
+</article>
+<section class="call"><h2>More about circuits</h2><ul class="topics"><li><a href="hand-drawn-circuits.html">From hand drawing to schematic</a><span>How to draw so the symbols are read right</span></li><li><a href="circuit-solver.html">Solve a circuit step by step</a><span>Nodal and mesh analysis on the same circuit</span></li><li><a href="karnaugh-map.html">Karnaugh map</a><span>Fill in a map with 3 or 4 variables, and see the shortest expression</span></li><li><a href="logic-gates.html">Logic gates</a><span>The seven gates, and a circuit with only NAND</span></li><li><a href="counters.html">Counters with flip-flops</a><span>From a sequence to a circuit in four steps</span></li></ul></section>
+</main>
+<footer class="foot"><p>JouleSketch is made in Denmark by Marius Bjerregaard. For iPhone, iPad, and Mac.</p><p><a href="support.html">Support</a> &nbsp; <a href="privacy.html">Privacy</a> &nbsp; <a href="guide/index.html">Guide</a> &nbsp; <a href="https://github.com/Marius-Bjerregaard/joulesketch-components">Make your own components</a></p></footer>
+</body>
+</html>

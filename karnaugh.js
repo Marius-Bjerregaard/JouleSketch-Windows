@@ -52,7 +52,7 @@ if (typeof document !== "undefined") for (const root of document.querySelectorAl
   const maps = { 3: [1, 0, 1, 0, 1, 0, 1, 1], 4: [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2] };
   let variables = 3, values = maps[3];
 
-  const html = (p, names) => { const t = Karnaugh.term(p, names); return t.length ? t.map(([n, not]) => not ? `<span class="over">${n}</span>` : n).join("") : "1"; };
+  const html = (p, names) => { const t = Karnaugh.term(p, names); return t.length ? t.map(([n, not]) => not ? `<span class="over"><span class="said">${words.not} </span>${n}</span>` : n).join("") : "1"; };
   const spoken = (p, names) => { const t = Karnaugh.term(p, names); return t.length ? t.map(([n, not]) => not ? `${words.not} ${n}` : n).join(` ${words.and} `) : "1"; };
 
   function draw(focus) {

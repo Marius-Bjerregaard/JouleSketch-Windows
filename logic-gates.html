@@ -36,11 +36,11 @@
 <p>NOT har kun én indgang og giver det modsatte.</p>
 <h2>Læs et kredsløb</h2>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="guide/billeder/gates-dark.svg"><img src="guide/billeder/gates.svg" alt="A og B går til en AND, og C går vendt ind i en OR sammen med den" width="700" height="314" loading="lazy" decoding="async"></picture><figcaption>Ledninger med et 1-tal er orange.</figcaption></figure>
-<p>Begynd ved indgangene. AND-gaten giver AB. C bliver vendt af cirklen på OR-gatens indgang og er derfor <span class="over">C</span>. OR-gaten lægger dem sammen:</p>
-<p class="math">Y = AB + <span class="over">C</span></p>
+<p>Begynd ved indgangene. AND-gaten giver AB. C bliver vendt af cirklen på OR-gatens indgang og er derfor <span class="over"><span class="said">ikke </span>C</span>. OR-gaten lægger dem sammen:</p>
+<p class="math">Y = AB + <span class="over"><span class="said">ikke </span>C</span></p>
 <h2>Kun med NAND</h2>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="guide/billeder/only-nand-dark.svg"><img src="guide/billeder/only-nand.svg" alt="Det samme kredsløb med to NAND-gates" width="700" height="314" loading="lazy" decoding="async"></picture><figcaption>To NAND-gates giver det samme.</figcaption></figure>
-<p>Den første NAND giver <span class="over">AB</span>. Den anden tager det sammen med C, og De Morgans regel gør resten: en NAND giver 1, når mindst én af indgangene er 0. Det sker, når <span class="over">AB</span> er 0, altså når AB er 1, eller når C er 0. Derfor er svaret AB + <span class="over">C</span>. En kreds som 7400 har fire NAND-gates, så den kan bygge hele kredsløbet.</p>
+<p>Den første NAND giver <span class="over"><span class="said">ikke </span>AB</span>. Den anden tager det sammen med C, og De Morgans regel gør resten: en NAND giver 1, når mindst én af indgangene er 0. Det sker, når <span class="over"><span class="said">ikke </span>AB</span> er 0, altså når AB er 1, eller når C er 0. Derfor er svaret AB + <span class="over"><span class="said">ikke </span>C</span>. En kreds som 7400 har fire NAND-gates, så den kan bygge hele kredsløbet.</p>
 <h2>I appen</h2>
 <p>Tegn gates i JouleSketch, og tryk på indgangene for at skifte dem. Appen laver sandhedstabellen og viser det samme kredsløb kun med NAND eller kun med NOR. I biblioteket ligger rigtige kredse som 7400 og 74HC138 med deres benforbindelser.</p>
 <p><a href="guide/digital.html">Gates i guiden</a></p>

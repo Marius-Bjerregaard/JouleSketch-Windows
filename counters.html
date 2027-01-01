@@ -36,7 +36,7 @@
 <h2>2. Find indgangene</h2>
 <p>En D-flip-flop bliver til det, der står på D. Derfor er D1 og D0 de samme som de næste Q1 og Q0:</p>
 <table><thead><tr><th scope="col">Q1</th><th scope="col">Q0</th><th scope="col">D1</th><th scope="col">D0</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>1</td><td>0</td><td>0</td></tr></tbody></table>
-<p class="math">D1 = Q1 ⊕ Q0<br>D0 = <span class="over">Q0</span></p>
+<p class="math">D1 = Q1 ⊕ Q0<br>D0 = <span class="over"><span class="said">ikke </span>Q0</span></p>
 <h2>3. Tegn kredsløbet</h2>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="guide/billeder/counter-dark.svg"><img src="guide/billeder/counter.svg" alt="To D-flip-flops med fælles clock og en XOR foran den ene" width="804" height="504" loading="lazy" decoding="async"></picture><figcaption>Begge flip-flops har den samme clock. Derfor hedder den synkron.</figcaption></figure>
 <h2>4. Tjek med et tidsdiagram</h2>
@@ -44,7 +44,7 @@
 <p>Q0 skifter for hver stigende flanke, og Q1 for hver anden.</p>
 <h2>Den samme tæller i Gray-kode</h2>
 <p>I rækken 00, 01, 11, 10 skifter kun én bit ad gangen. Det giver endnu kortere udtryk:</p>
-<p class="math">D1 = Q0<br>D0 = <span class="over">Q1</span></p>
+<p class="math">D1 = Q0<br>D0 = <span class="over"><span class="said">ikke </span>Q1</span></p>
 <h2>I appen</h2>
 <p>Skriv talrækken i JouleSketch, og få udtrykkene for D-, JK-, T- eller SR-flip-flops. Tegn kredsløbet, og få tilstandstabel, tilstandsdiagram og tidsdiagram af det.</p>
 <p><a href="guide/flip-flop-calculator.html">Flip-flop-lommeregneren i guiden</a></p>

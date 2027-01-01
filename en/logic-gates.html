@@ -36,11 +36,11 @@
 <p>NOT has only one input and gives the opposite.</p>
 <h2>Read a circuit</h2>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="../guide/billeder/gates-dark.svg"><img src="../guide/billeder/gates.svg" alt="A and B go to an AND, and C goes inverted into an OR with it" width="700" height="314" loading="lazy" decoding="async"></picture><figcaption>Wires carrying a 1 are orange.</figcaption></figure>
-<p>Start at the inputs. The AND gate gives AB. C is inverted by the circle on the OR gate’s input, so it’s <span class="over">C</span>. The OR gate combines them:</p>
-<p class="math">Y = AB + <span class="over">C</span></p>
+<p>Start at the inputs. The AND gate gives AB. C is inverted by the circle on the OR gate’s input, so it’s <span class="over"><span class="said">not </span>C</span>. The OR gate combines them:</p>
+<p class="math">Y = AB + <span class="over"><span class="said">not </span>C</span></p>
 <h2>With only NAND</h2>
 <figure><picture><source media="(prefers-color-scheme: dark)" srcset="../guide/billeder/only-nand-dark.svg"><img src="../guide/billeder/only-nand.svg" alt="The same circuit with two NAND gates" width="700" height="314" loading="lazy" decoding="async"></picture><figcaption>Two NAND gates do the same.</figcaption></figure>
-<p>The first NAND gives <span class="over">AB</span>. The second takes that together with C, and De Morgan’s law does the rest: a NAND gives 1 when at least one input is 0. That happens when <span class="over">AB</span> is 0, so when AB is 1, or when C is 0. The answer is therefore AB + <span class="over">C</span>. A chip such as the 7400 has four NAND gates, so one is enough for the whole circuit.</p>
+<p>The first NAND gives <span class="over"><span class="said">not </span>AB</span>. The second takes that together with C, and De Morgan’s law does the rest: a NAND gives 1 when at least one input is 0. That happens when <span class="over"><span class="said">not </span>AB</span> is 0, so when AB is 1, or when C is 0. The answer is therefore AB + <span class="over"><span class="said">not </span>C</span>. A chip such as the 7400 has four NAND gates, so one is enough for the whole circuit.</p>
 <h2>In the app</h2>
 <p>Draw gates in JouleSketch, and tap the inputs to flip them. The app makes the truth table and shows the same circuit with only NAND or only NOR. The library has real chips such as the 7400 and the 74HC138 with their pinouts.</p>
 <p><a href="guide/digital.html">Gates in the guide</a></p>

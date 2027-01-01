@@ -74,6 +74,7 @@ figcaption { color: var(--quiet); font-size: .95rem; margin-top: .5rem; }
 .math { display: block; max-width: 40rem; margin: 0 0 1rem; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--wire); font-variant-numeric: tabular-nums; overflow-x: auto; white-space: nowrap; }
 .math i { font-family: "New York", Georgia, serif; }
 .over { text-decoration: overline; text-decoration-thickness: 1.5px; }
+.said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .call { margin-block: 2.8rem 1rem; padding-top: 1.8rem; border-top: 1px solid var(--line); }
 table { border-collapse: collapse; margin: 0 0 1rem; font-variant-numeric: tabular-nums; }
 th, td { padding: .3rem .9rem; text-align: center; border-bottom: 1px solid var(--line); }
